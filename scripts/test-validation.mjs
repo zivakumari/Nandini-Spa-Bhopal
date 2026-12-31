@@ -19,7 +19,7 @@ function assert(condition, message) {
   }
 }
 
-const CANONICAL_DOMAIN = 'https://www.nandinispa.online';
+const CANONICAL_DOMAIN = 'https://nandinispa.store';
 const OFFICIAL_EMAIL = 'sannybhai0088@gmail.com';
 const OFFICIAL_ADDRESS = 'Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028';
 const NEW_MAPS_EMBED_URL = 'https://maps.google.com/maps?q=Rohan%20Plaza%2C%20C%20301%2C%20DP%20Rd%2C%20above%20Aarambh%20Banquet%20Hall%2C%20Sade%20Satra%20Nali%2C%20Hadapsar%2C%20Pune%2C%20Maharashtra%20411028&t=&z=16&ie=UTF8&iwloc=B&output=embed';
@@ -31,7 +31,7 @@ const sitemapPath = path.join(distDir, 'sitemap.xml');
 assert(fs.existsSync(sitemapPath), 'dist/sitemap.xml exists');
 if (fs.existsSync(sitemapPath)) {
   const content = fs.readFileSync(sitemapPath, 'utf8');
-  assert(content.includes('<urlset'), 'sitemap.xml has <urlset>');
+  assert(content.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'), 'sitemap.xml has standard Sitemap 0.9 <urlset>');
   assert(content.includes(`${CANONICAL_DOMAIN}/`), 'sitemap.xml contains homepage');
   assert(content.includes(`${CANONICAL_DOMAIN}/massage-centre-mp-nagar`), 'sitemap.xml contains /massage-centre-mp-nagar');
   assert(content.includes(`${CANONICAL_DOMAIN}/full-body-massage`), 'sitemap.xml contains /full-body-massage');
@@ -43,6 +43,13 @@ if (fs.existsSync(sitemapPath)) {
   assert(content.includes(`${CANONICAL_DOMAIN}/booking`), 'sitemap.xml contains /booking');
   assert(!content.includes('/404'), 'sitemap.xml correctly excludes 404 page');
   assert(!content.includes('github.io'), 'sitemap.xml contains zero github.io references');
+  assert(!content.includes('nandinispa.online'), 'sitemap.xml contains zero old nandinispa.online references');
+  const locs = [...content.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  assert(locs.length === 15, `sitemap.xml has 15 canonical indexable URLs (got ${locs.length})`);
+  assert(new Set(locs).size === locs.length, 'sitemap.xml contains zero duplicate URLs');
+  assert(locs.every((u) => u.startsWith(`${CANONICAL_DOMAIN}/`)), 'every sitemap <loc> uses canonical HTTPS nandinispa.store domain');
+  const lastmods = [...content.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
+  assert(lastmods.length === locs.length && lastmods.every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)), 'every sitemap entry has a valid YYYY-MM-DD lastmod');
 }
 
 // 2. Validate robots.txt
@@ -55,8 +62,9 @@ if (fs.existsSync(robotsPath)) {
   assert(content.includes('Allow: /assets/'), 'robots.txt explicitly allows assets directory for rendering');
   assert(content.includes(`Sitemap: ${CANONICAL_DOMAIN}/sitemap.xml`), 'robots.txt points to canonical sitemap');
   assert(content.includes('Disallow: /*.zip$'), 'robots.txt blocks private zip files');
-  assert(content.includes('Disallow: /404'), 'robots.txt blocks /404');
+  assert(!content.includes('Disallow: /404'), 'robots.txt lets crawlers read /404 noindex directive instead of blocking it');
   assert(!content.includes('github.io'), 'robots.txt contains zero github.io references');
+  assert(!content.includes('nandinispa.online'), 'robots.txt contains zero old nandinispa.online references');
   assert(!/bhopal/i.test(content), 'robots.txt contains zero old Bhopal references');
 }
 
@@ -68,7 +76,15 @@ if (fs.existsSync(vercelConfigPath)) {
   assert(vContent.includes('text/plain; charset=UTF-8'), 'vercel.json sets text/plain charset for robots.txt');
   assert(vContent.includes('application/xml; charset=UTF-8'), 'vercel.json sets application/xml charset for sitemap.xml');
   assert(vContent.includes('must-revalidate'), 'vercel.json enforces must-revalidate on robots.txt and sitemap.xml');
-  assert(vContent.includes('https://www.nandinispa.online/$1'), 'vercel.json redirects non-www to canonical www domain');
+  assert(vContent.includes('X-Robots-Tag') && vContent.includes('noindex, follow'), 'vercel.json sets X-Robots-Tag noindex on /404');
+  assert(!vContent.includes('nandinispa.online'), 'vercel.json contains zero old nandinispa.online redirects');
+  assert(!vContent.includes('www.nandinispa.store'), 'vercel.json avoids conflicting www redirect rules that could loop with Vercel Dashboard');
+  try {
+    JSON.parse(vContent);
+    assert(true, 'vercel.json is valid JSON');
+  } catch (err) {
+    assert(false, `vercel.json parse error: ${err.message}`);
+  }
 }
 
 // 2b. Validate Google Maps Integration & Official Address
@@ -113,6 +129,7 @@ if (fs.existsSync(indexHtmlPath)) {
   assert(!/bhopal|462011|Ram Gopal|Indira Press/i.test(iContent), 'index.html contains zero old Bhopal address references');
   assert(iContent.includes(CANONICAL_DOMAIN), 'index.html has canonical domain');
   assert(!iContent.includes('github.io'), 'index.html contains zero github.io references');
+  assert(!iContent.includes('nandinispa.online'), 'index.html contains zero old nandinispa.online references');
 }
 
 const mapsEmbedComponentPath = path.join(rootDir, 'src', 'components', 'GoogleMapsEmbed.tsx');
@@ -165,6 +182,9 @@ for (const r of routesToCheck) {
     assert(html.includes('application/ld+json'), `${r.file} has JSON-LD structured data`);
     assert(html.includes('<noscript>'), `${r.file} has static noscript fallback for non-JS crawlers`);
     assert(!html.includes('github.io'), `${r.file} contains zero github.io references`);
+    assert(!html.includes('nandinispa.online'), `${r.file} contains zero old nandinispa.online references`);
+    const canonicalCount = (html.match(/<link[^>]*rel=["']canonical["'][^>]*>/gi) || []).length;
+    assert(canonicalCount === 1, `${r.file} has exactly one canonical tag (got ${canonicalCount})`);
     assert(!oldEmailPattern1.test(html), `${r.file} contains zero old anilbhai email references`);
     assert(!oldEmailPattern2.test(html), `${r.file} contains zero old karanbhai email references`);
     assert(!/bhopal|462011|Ram Gopal|Indira Press/i.test(html), `${r.file} contains zero old Bhopal address references`);
@@ -176,7 +196,7 @@ for (const r of routesToCheck) {
     assert(html.includes('411028'), `${r.file} contains postal code 411028`);
 
     // Verify JSON-LD parses cleanly
-    const jsonLdMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i);
+    const jsonLdMatch = html.match(/<script(?:\s+id=["']schema-org-jsonld["'])?\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i);
     assert(jsonLdMatch !== null, `${r.file} contains JSON-LD script block`);
     if (jsonLdMatch) {
       try {

@@ -111,7 +111,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   brandShort: "Nandini Spa",
   tagline: "Sanctuary of Restorative Spa & Holistic Bodywork",
   shortDescription: "An exquisite restorative wellness and spa sanctuary in Hadapsar, Pune, Maharashtra. Uniting therapeutic deep-tissue bodywork, warm basalt stone care, authentic Ayurvedic rituals, and calming botanical aromatherapy in quiet, climate-controlled suites.",
-  siteUrl: typeof import.meta !== "undefined" && import.meta.env?.VITE_SITE_URL ? import.meta.env.VITE_SITE_URL : "https://www.nandinispa.online",
+  siteUrl: typeof import.meta !== "undefined" && import.meta.env?.VITE_SITE_URL ? import.meta.env.VITE_SITE_URL : "https://nandinispa.store",
   zipFileName: "nandini-spa-project.zip",
   
   // Official Brand Logo (From user horizontal lockup: media_1793003978134)

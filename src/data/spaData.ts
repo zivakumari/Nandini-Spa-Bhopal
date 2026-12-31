@@ -55,7 +55,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Passive assisted mobility stretching and cool herbal mist'
     ],
     idealFor: 'Busy executives, athletes, and individuals suffering from persistent neck, shoulder, or lower back stiffness.',
-    imageUrl: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&h=750&q=80',
   },
   {
     id: 'oceanic-basalt-stone',
@@ -79,7 +79,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Stationary alignment stone placement over spinal chakras'
     ],
     idealFor: 'Those who carry accumulated daily fatigue and desire deep muscular release without intense manual pressure.',
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1200&h=750&q=80',
   },
   {
     id: 'vedic-shirodhara-abhyanga',
@@ -103,7 +103,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Gentle scalp massage and restorative saffron-cardamom infusion'
     ],
     idealFor: 'Anyone enduring persistent mental exhaustion, sleep disruptions, intense screen fatigue, or burnout.',
-    imageUrl: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'ayurvedic-potli-massage',
@@ -126,7 +126,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Warm herbal towel compress and calming turmeric tisane'
     ],
     idealFor: 'Individuals with frozen shoulders, back spasms, arthritis discomfort, or sports fatigue.',
-    imageUrl: 'https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/6187652/pexels-photo-6187652.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'aquatic-aromatherapy-flow',
@@ -149,7 +149,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Soothing cranial acupressure release'
     ],
     idealFor: 'Those seeking gentle, comforting holistic touch to decompress and recharge mental clarity.',
-    imageUrl: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/3865676/pexels-photo-3865676.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'balinese-palm-harmony',
@@ -172,7 +172,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Aromatic warm compress and ginger-lemongrass infusion'
     ],
     idealFor: 'Anyone feeling physically drained, seeking medium-firm holistic bodywork with rich cultural heritage.',
-    imageUrl: 'https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/6187644/pexels-photo-6187644.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'swedish-stress-recovery',
@@ -196,7 +196,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Cooling camphor and herbal neck compress'
     ],
     idealFor: 'Professionals with desk fatigue, tech-neck soreness, or shoulder stiffness.',
-    imageUrl: 'https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=1200&h=750&q=80',
   },
   {
     id: 'thai-assisted-yoga-stretch',
@@ -219,7 +219,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Cranial traction, temple acupressure, and herbal jasmine tisane'
     ],
     idealFor: 'Athletes, yogis, runners, or anyone desiring deep stretch and joint opening without heavy oil application.',
-    imageUrl: 'https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/6187650/pexels-photo-6187650.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'cellular-collagen-facial',
@@ -242,7 +242,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Application of marine collagen biocellulose mask and UV defense'
     ],
     idealFor: 'Urban dwellers seeking immediate skin brightening, lifted contours, and deep cellular hydration.',
-    imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/3985330/pexels-photo-3985330.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'thalasso-sea-salt-cocoon',
@@ -265,7 +265,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Detoxifying thermal clay wrap and velvet moisture lock'
     ],
     idealFor: 'Individuals feeling sluggish, congested, or experiencing dry, uneven whole-body skin texture.',
-    imageUrl: 'https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/3998005/pexels-photo-3998005.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'nandini-couples-haven',
@@ -289,7 +289,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Private suite lounge time with signature infused herbal tea'
     ],
     idealFor: 'Anniversaries, milestone celebrations, or partners seeking a shared sanctuary of renewal.',
-    imageUrl: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'oriental-reflex-pathway',
@@ -312,7 +312,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Cooling mint cream finish with warm towel wrap'
     ],
     idealFor: 'Travelers, active walkers, or anyone on their feet all day seeking quick restorative relief.',
-    imageUrl: 'https://images.unsplash.com/photo-1519735777090-ec97162dc266?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/6629561/pexels-photo-6629561.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'spinal-alignment-kinesiology',
@@ -335,7 +335,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Gentle passive spinal traction and cooling herbal liniment finish'
     ],
     idealFor: 'Individuals enduring stubborn back spasms, computer-neck curvature, or sciatica tightness.',
-    imageUrl: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.pexels.com/photos/6629559/pexels-photo-6629559.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
   {
     id: 'hydro-botanical-soak-ritual',
@@ -358,7 +358,7 @@ export const SPA_SERVICES: SpaService[] = [
       'Warm rainfall shower rinse and velvet botanical moisturization'
     ],
     idealFor: 'Those desiring gentle full-body hydrotherapy to soothe sore joints and nourish dry skin.',
-    imageUrl: 'https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&h=750&q=80',
   }
 ];
 
@@ -367,64 +367,64 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'ng-1',
     title: 'Nandini Spa Tranquility Lounge',
     category: 'Sanctuary Spaces',
-    imageUrl: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Calming soft cream and sand lounge space featuring botanical decor and warm ambient lighting.'
+    imageUrl: 'https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=1200&h=900&q=80',
+    caption: 'Serene lounge suite overlooking calm water and lush botanical greenery in natural daylight.'
   },
   {
     id: 'ng-2',
     title: 'Heated Volcanic Basalt Stones',
     category: 'Therapies',
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Carefully smoothed basalt stones heated in aromatic botanical mineral baths.'
+    imageUrl: 'https://images.pexels.com/photos/6187657/pexels-photo-6187657.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    caption: 'Smooth heated volcanic basalt stones aligned along the spine with warm herbal oil on soft linen.'
   },
   {
     id: 'ng-3',
-    title: 'Traditional Vedic Shirodhara Stream',
+    title: 'Warm Botanical Oil Infusion Ritual',
     category: 'Therapies',
-    imageUrl: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Continuous medicated oil stream poured with steady rhythm over the third eye for deep mental calm.'
+    imageUrl: 'https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    caption: 'Gentle warm oil drops applied from an amber apothecary bottle under soft candlelight.'
   },
   {
     id: 'ng-4',
-    title: 'Vedic Potli Herbal Poultice Ritual',
+    title: 'Restorative Back & Shoulder Bodywork',
     category: 'Therapies',
-    imageUrl: 'https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Steamed medicated herbal poultices prepared freshly with Himalayan rock salt and restorative herbs.'
+    imageUrl: 'https://images.pexels.com/photos/6629608/pexels-photo-6629608.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    caption: 'Soothing full-back oil massage focused on releasing accumulated shoulder and spinal tension.'
   },
   {
     id: 'ng-5',
     title: 'Deep Muscular Release & Myofascial Bodywork',
     category: 'Therapies',
-    imageUrl: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&h=900&q=80',
     caption: 'Master kinesiologist applying focused anatomical pressure along spinal and trapezius tension zones.'
   },
   {
     id: 'ng-6',
-    title: 'Private Couples Sanctuary Suite',
+    title: 'Candlelit Private Sanctuary Suite',
     category: 'Sanctuary Spaces',
-    imageUrl: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Secluded VIP suite with side-by-side heated tables and private rain shower facilities.'
+    imageUrl: 'https://images.pexels.com/photos/6187639/pexels-photo-6187639.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    caption: 'Warm drapery, tranquil ambient lighting, and dedicated therapy tables prepared for total privacy.'
   },
   {
     id: 'ng-7',
-    title: 'Botanical Peptide Facial Suite',
+    title: 'Botanical Clay Facial Suite',
     category: 'Botanicals',
-    imageUrl: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Private serene facial treatment suite with cooling jade drainage and pure organic plant serums.'
+    imageUrl: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&h=900&q=80',
+    caption: 'Private serene facial treatment suite with natural botanical clay mask application.'
   },
   {
     id: 'ng-8',
     title: 'Cold-Pressed Botanical Essential Oils',
     category: 'Botanicals',
-    imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Steam-distilled single-origin essential oils free from parabens, synthetic fragrances, or fillers.'
+    imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1200&h=900&q=80',
+    caption: 'Steam-distilled single-origin essential oils in amber glass free from synthetic fragrances or fillers.'
   },
   {
     id: 'ng-9',
     title: 'Acupressure Foot Reflexology Pathway',
     category: 'Therapies',
-    imageUrl: 'https://images.unsplash.com/photo-1519735777090-ec97162dc266?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Focused reflexology and Kansa bronze wand work addressing plantar pressure points and leg vitality.'
+    imageUrl: 'https://images.pexels.com/photos/6629561/pexels-photo-6629561.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    caption: 'Focused foot reflexology massage with warm botanical oil to ease tired lower legs and feet.'
   }
 ];
 

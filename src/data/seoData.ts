@@ -12,13 +12,12 @@ export interface RouteSEOConfig {
 }
 
 /**
- * Verified absolute base URL for production
+ * Always return the single authoritative canonical production base URL.
+ * Never derive canonicals from window.location.origin, because preview deploys
+ * or alternate hosts (e.g. www.) would emit conflicting canonical URLs.
  */
 export const getProductionBaseUrl = (): string => {
-  if (typeof window !== 'undefined' && window.location.origin && !window.location.origin.includes('localhost') && !window.location.origin.includes('127.0.0.1')) {
-    return window.location.origin.replace(/\/+$/, '');
-  }
-  return (BUSINESS_CONFIG.siteUrl || 'https://www.nandinispa.online').replace(/\/+$/, '');
+  return (BUSINESS_CONFIG.siteUrl || 'https://nandinispa.store').replace(/\/+$/, '');
 };
 
 /**
@@ -32,7 +31,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Best Spa in Pune, Spa in Pune, Massage Centre in Pune, Body Massage Centre in Pune, Full Body Massage in Pune, Luxury Spa in Pune, Spa in Hadapsar Pune, Spa Near Me, Spa near Sade Satra Nali, Spa in Hadapsar, Massage Spa in Pune',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Best Spa in Pune — Luxury Body Massage & Wellness Sanctuary',
   },
   about: {
@@ -62,7 +61,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Full Body Massage in Pune, Body Massage Centre in Pune, Best Body Massage Pune, Deep Tissue Massage Pune, Massage Centre in Hadapsar, Body Massage Near Me',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Therapeutic Full Body Massage in Pune — Deep Tissue & Swedish Bodywork',
   },
   coupleSpa: {
@@ -72,7 +71,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Couple Spa in Pune, Couple Massage in Pune, Couples Spa Package Pune, Romantic Spa Pune, VIP Couple Suite Hadapsar, Best Spa in Pune for Couples',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Luxury Couple Spa in Pune — Private VIP Suite & Synchronized Massages',
   },
   luxurySpa: {
@@ -82,7 +81,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Luxury Spa in Pune, Premium Spa in Pune, 5 Star Spa Experience Pune, Best Spa in Pune, VIP Spa Sanctuary Hadapsar, Executive Wellness Pune',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: '5-Star Luxury Spa in Pune — Executive Wellness & Private Suites',
   },
   thaiMassage: {
@@ -92,7 +91,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Thai Massage in Pune, Traditional Thai Massage Pune, Thai Bodywork Hadapsar Pune, Assisted Yoga Stretch Pune, Deep Stretch Massage Pune',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Traditional Thai Massage in Pune — Assisted Yoga Stretch & Mobility',
   },
   aromatherapyMassage: {
@@ -102,7 +101,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Aromatherapy Massage Pune, Aromatherapy Spa in Pune, Essential Oil Massage Pune, Relaxation Spa in Pune, Best Spa in Hadapsar Pune',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Therapeutic Aromatherapy Massage in Pune — Organic Botanical Healing',
   },
   swedishMassage: {
@@ -112,7 +111,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Swedish Massage Pune, Swedish Massage in Pune, Relaxation Massage Pune, Neck and Shoulder Massage Pune, Body Massage Centre in Pune',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Classic Swedish Massage in Pune — Stress Recovery & Muscular Decompression',
   },
   massageCentreMpNagar: {
@@ -122,7 +121,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Massage Centre in Hadapsar, Spa in Hadapsar Pune, Best Spa Near Hadapsar, Spa Near Sade Satra Nali, Massage Centre Near Rohan Plaza, Massage Near Me Pune, Spa on DP Road Hadapsar, Massage Spa in Pune',
     ogType: 'place',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Premier Massage Centre in Hadapsar, Pune — Nandini Spa Sanctuary',
   },
   contact: {
@@ -132,7 +131,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Contact Nandini Spa Pune, Spa in Hadapsar Pune, Nandini Spa Phone, Spa Directions Pune, Massage Centre Near Sade Satra Nali, Spa Near Me, Spa at Rohan Plaza',
     ogType: 'place',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Contact Nandini Spa — Official Pune Location & Concierge',
   },
   booking: {
@@ -152,7 +151,7 @@ export const ROUTE_SEO: Record<string, RouteSEOConfig> = {
     robots: 'index, follow',
     keywords: 'Nandini Spa Gallery, Spa Photos Pune, Massage Therapy Rooms Pune, Spa Suite Images Hadapsar, Luxury Spa Pune Pictures',
     ogType: 'website',
-    ogImage: '/nandini-spa-location-updated.png',
+    ogImage: '/nandini-spa-og.jpg',
     h1: 'Visual Tour of Nandini Spa Sanctuary in Pune',
   },
   privacyPolicy: {
@@ -198,12 +197,12 @@ export const generateLocalBusinessSchema = (baseUrl: string) => {
     name: BUSINESS_CONFIG.brandName,
     alternateName: `${BUSINESS_CONFIG.brandName} & Wellness Sanctuary Pune`,
     description: BUSINESS_CONFIG.shortDescription,
-    url: baseUrl,
+    url: `${baseUrl}/`,
     telephone: BUSINESS_CONFIG.phone ? BUSINESS_CONFIG.phone.replace(/[^0-9+]/g, '') : '+919060433848',
     email: BUSINESS_CONFIG.email,
     logo: `${baseUrl}/nandini-logo-horizontal.png`,
     image: [
-      `${baseUrl}/nandini-spa-location-updated.png`,
+      `${baseUrl}/nandini-spa-og.jpg`,
       `${baseUrl}/nandini-logo-horizontal.png`,
       `${baseUrl}/nandini-emblem.png`,
     ],
@@ -403,7 +402,7 @@ export const generateBreadcrumbsSchema = (
       '@type': 'ListItem',
       position: idx + 1,
       name: crumb.name,
-      item: `${baseUrl}${crumb.path === '/' ? '' : crumb.path}`,
+      item: `${baseUrl}${crumb.path === '/' ? '/' : crumb.path}`,
     })),
   };
 };
@@ -446,7 +445,7 @@ export const generateServiceSchema = (
     provider: {
       '@type': 'DaySpa',
       name: providerName,
-      url: baseUrl,
+      url: `${baseUrl}/`,
     },
     areaServed: {
       '@type': 'AdministrativeArea',

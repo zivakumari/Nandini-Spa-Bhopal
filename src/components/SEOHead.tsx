@@ -78,11 +78,9 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ config, structuredData }) => {
     setMetaTag('name', 'twitter:image', absoluteImageUrl);
     setMetaTag('name', 'twitter:image:alt', `${BUSINESS_CONFIG.brandName} - ${config.title}`);
 
-    // 6. Schema.org JSON-LD structured data
-    const existingScript = document.head.querySelector('#schema-org-jsonld');
-    if (existingScript) {
-      existingScript.remove();
-    }
+    // 6. Schema.org JSON-LD structured data — replace any prerendered or previous script cleanly
+    const existingScripts = document.head.querySelectorAll('script[type="application/ld+json"]');
+    existingScripts.forEach((el) => el.remove());
 
     if (structuredData) {
       const script = document.createElement('script');
@@ -100,23 +98,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ config, structuredData }) => {
     };
   }, [location.pathname, config, structuredData, canonicalUrl, absoluteImageUrl, robots]);
 
-  // In React 19, native metadata tags can also be rendered directly
-  return (
-    <>
-      <title>{config.title}</title>
-      <meta name="description" content={config.description} />
-      <meta name="robots" content={robots} />
-      {config.keywords && <meta name="keywords" content={config.keywords} />}
-      <link rel="canonical" href={canonicalUrl} />
-      <meta property="og:title" content={config.title} />
-      <meta property="og:description" content={config.description} />
-      <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:type" content={config.ogType || 'website'} />
-      <meta property="og:image" content={absoluteImageUrl} />
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={config.title} />
-      <meta name="twitter:description" content={config.description} />
-      <meta name="twitter:image" content={absoluteImageUrl} />
-    </>
-  );
+  // Head tags are managed deterministically via useEffect above (and prerendered at build time)
+  // to avoid React 19 hoisting duplicate meta/canonical/OG tags alongside index.html.
+  return null;
 };

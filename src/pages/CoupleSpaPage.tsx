@@ -183,12 +183,12 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
           <div className="lg:col-span-5">
             <div className="rounded-xl overflow-hidden shadow-lg border border-[#E3DACD] aspect-4/3 bg-[#F3EFE6]">
               <img
-                src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80"
-                alt="VIP Couples Spa Suite at Nandini Spa Pune"
+                src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Serene candlelit VIP sanctuary suite with orchids at Nandini Spa Pune"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width="800"
-                height="600"
+                height="533"
               />
             </div>
           </div>

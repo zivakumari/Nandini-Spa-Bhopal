@@ -74,12 +74,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
           <div className="lg:col-span-6">
             <div className="rounded-xl overflow-hidden shadow-xl aspect-4/3 bg-[#F3EFE6] border border-[#E3DACD]">
               <img
-                src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80"
-                alt="Therapeutic wellness sanctuary suites at Nandini Spa Pune"
+                src="https://images.pexels.com/photos/6187641/pexels-photo-6187641.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Therapist performing restorative hot basalt stone bodywork at Nandini Spa Pune"
                 referrerPolicy="no-referrer"
                 loading="lazy"
                 width="800"
-                height="600"
+                height="533"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -164,9 +164,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
           
           <div className="order-2 lg:order-1 rounded-xl overflow-hidden shadow-lg aspect-4/3 bg-[#F3EFE6] border border-[#E3DACD]">
             <img
-              src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80"
-              alt="Thermal volcanic stone treatment at Nandini Spa"
+              src="https://images.pexels.com/photos/6187646/pexels-photo-6187646.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Certified therapist gently placing warm volcanic stones along the neck and shoulders at Nandini Spa"
               referrerPolicy="no-referrer"
+              loading="lazy"
+              width="800"
+              height="533"
               className="w-full h-full object-cover"
             />
           </div>

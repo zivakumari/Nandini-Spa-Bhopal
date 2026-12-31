@@ -1,16 +1,17 @@
 # Production robots.txt for Nandini Spa Pune
-# https://www.nandinispa.online/
+# https://nandinispa.store/
 
 User-agent: *
 Allow: /
 
-# Explicit resource access for Googlebot smartphone & rendering engines
+# Explicitly allow static assets needed for Googlebot rendering (CSS, JS, images)
 Allow: /assets/
 
-# Disallow private archives & error pages
+# Block private archive downloads
 Disallow: /*.zip$
-Disallow: /404
-Disallow: /404.html
 
-# XML Sitemap Pointer
-Sitemap: https://www.nandinispa.online/sitemap.xml
+# Note: /404 uses meta robots "noindex, follow" and X-Robots-Tag header
+# so search engines can crawl it and drop it cleanly rather than blocking it.
+
+# XML Sitemap
+Sitemap: https://nandinispa.store/sitemap.xml

@@ -292,8 +292,8 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
           <div className="lg:col-span-6">
             <div className="rounded-xl overflow-hidden shadow-lg border border-[#E3DACD] aspect-4/3 bg-white">
               <img
-                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80"
-                alt="Therapist performing deep tissue full body massage in Pune at Nandini Spa"
+                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&h=900&q=80"
+                alt="Therapist pouring warm massage oil onto a guest during full body massage at Nandini Spa Pune"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width="800"

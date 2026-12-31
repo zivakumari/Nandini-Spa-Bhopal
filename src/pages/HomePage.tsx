@@ -58,16 +58,16 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* Background Spa Visual with Warm Natural Lighting */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1280&q=80"
-            srcSet="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=640&q=75 640w, https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1024&q=80 1024w, https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80 1600w"
+            src="https://images.pexels.com/photos/6187639/pexels-photo-6187639.jpeg?auto=compress&cs=tinysrgb&w=1280"
+            srcSet="https://images.pexels.com/photos/6187639/pexels-photo-6187639.jpeg?auto=compress&cs=tinysrgb&w=640 640w, https://images.pexels.com/photos/6187639/pexels-photo-6187639.jpeg?auto=compress&cs=tinysrgb&w=1024 1024w, https://images.pexels.com/photos/6187639/pexels-photo-6187639.jpeg?auto=compress&cs=tinysrgb&w=1600 1600w"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1600px"
-            alt="Nandini Spa peaceful treatment suite in Pune"
+            alt="Master spa therapist performing a warm basalt stone massage inside a private sanctuary suite at Nandini Spa Pune"
             referrerPolicy="no-referrer"
             loading="eager"
             fetchPriority="high"
             width="1600"
-            height="900"
-            className="w-full h-full object-cover object-center filter brightness-[0.76] contrast-[1.05]"
+            height="1067"
+            className="w-full h-full object-cover object-center filter brightness-[0.82] contrast-[1.04]"
           />
           {/* Warm Espresso and Terracotta Scrim */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#201C17]/95 via-[#201C17]/85 to-[#201C17]/55" />
@@ -152,11 +152,11 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-xl overflow-hidden shadow-lg aspect-4/3 sm:aspect-5/4 bg-[#F3EFE6] border border-[#E3DACD]">
               <img
-                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
-                alt="Therapist preparing restorative bodywork at Nandini Spa Pune"
+                src="https://images.pexels.com/photos/3757952/pexels-photo-3757952.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                alt="Guest enjoying a soothing back massage in warm natural light at Nandini Spa Pune"
                 loading="lazy"
                 width="800"
-                height="600"
+                height="533"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
