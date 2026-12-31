@@ -21,44 +21,44 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
 
   const faqs = [
     {
-      q: 'Where is Nandini Spa located in MP Nagar, Bhopal?',
-      a: 'Nandini Spa is situated at 22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011 (Coordinates: 23.2312, 77.4331). We are centrally located close to Habibganj (Rani Kamlapati Railway Station), DB City Mall, Chetak Bridge, and MP Nagar Zone-I.',
+      q: 'Where is Nandini Spa located in Hadapsar, Pune?',
+      a: 'Nandini Spa is situated at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028. We are easily accessible near Umang Hospital and Amanora Park.',
     },
     {
-      q: 'What are the operating hours of Nandini Spa in MP Nagar?',
+      q: 'What are the operating hours of Nandini Spa in Hadapsar?',
       a: 'Nandini Spa is open daily from 9:00 AM to 10:00 PM Monday through Sunday. Whether you need a morning reset before business meetings or an evening decompression, our sanctuary is prepared for your visit.',
     },
     {
-      q: 'What types of massage and spa services are offered at the MP Nagar branch?',
-      a: 'Our MP Nagar sanctuary offers therapeutic Full Body Massage (Deep Tissue, Swedish, Balinese), luxury Couple Spa VIP dual suites, authentic Traditional Thai Yoga Massage, warm Volcanic Basalt Stone therapy, Ayurvedic Shirodhara & Abhyanga rituals, and organic botanical facials.',
+      q: 'What types of massage and spa services are offered at the Hadapsar branch?',
+      a: 'Our Hadapsar sanctuary offers therapeutic Full Body Massage (Deep Tissue, Swedish, Balinese), luxury Couple Spa VIP dual suites, authentic Traditional Thai Yoga Massage, warm Volcanic Basalt Stone therapy, Ayurvedic Shirodhara & Abhyanga rituals, and organic botanical facials.',
     },
     {
-      q: 'Is parking available for guests visiting Nandini Spa in MP Nagar?',
-      a: 'Yes, convenient vehicle parking and drop-off spaces are readily available for all sanctuary guests, ensuring effortless arrival from anywhere in Bhopal.',
+      q: 'Is parking available for guests visiting Nandini Spa in Hadapsar?',
+      a: 'Yes, convenient vehicle parking and drop-off spaces are readily available for all sanctuary guests, ensuring effortless arrival from anywhere in Pune.',
     },
     {
-      q: 'How far is Nandini Spa from Habibganj (Rani Kamlapati) Railway Station?',
-      a: 'Nandini Spa is located approximately 1 to 2 kilometers from Habibganj / Rani Kamlapati Railway Station, making it the most convenient premium wellness stop for arriving travelers and hotel guests.',
+      q: 'What landmark is Nandini Spa located near in Sade Satra Nali, Hadapsar?',
+      a: 'Nandini Spa is located in Rohan Plaza (Unit C 301) on DP Road, directly above Aarambh Banquet Hall in Sade Satra Nali, Hadapsar, Pune, near Umang Hospital and behind Amanora Park.',
     },
     {
-      q: 'How do I book an appointment or get directions to Nandini Spa MP Nagar?',
+      q: 'How do I book an appointment or get directions to Nandini Spa Hadapsar?',
       a: 'You can book online through our website, call our concierge desk at +91 90604 33848, message on WhatsApp, or click "Get Directions" to navigate directly via Google Maps.',
     },
   ];
 
   const breadcrumbs = [
     { name: 'Home', path: '/' },
-    { name: 'Massage Centre MP Nagar', path: '/massage-centre-mp-nagar' },
+    { name: 'Massage Centre Hadapsar', path: '/massage-centre-mp-nagar' },
   ];
 
   const localHighlights = [
     {
-      title: 'Near Habibganj / Rani Kamlapati Station',
-      desc: 'Just minutes away from Bhopal’s world-class transit hub. Perfect for train travelers, hotel guests, and business visitors.',
+      title: 'Above Aarambh Banquet Hall',
+      desc: 'Easy-to-find location at Rohan Plaza, C 301, DP Road in Sade Satra Nali, Hadapsar, Pune.',
     },
     {
-      title: 'Centrally Positioned in MP Nagar',
-      desc: 'Situated at 22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, walking distance to MP Nagar commercial complexes, DB City Mall, and corporate offices.',
+      title: 'Centrally Positioned in Hadapsar',
+      desc: 'Situated at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     },
     {
       title: 'Open Daily (9:00 AM – 10:00 PM)',
@@ -88,21 +88,21 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
           <nav aria-label="Breadcrumb" className="mb-4 flex items-center justify-center gap-2 text-xs text-[#C5BBAF]">
             <Link to="/" className="hover:text-white transition-colors">Home</Link>
             <span>/</span>
-            <span className="text-[#7A9988] font-medium">Massage Centre in MP Nagar</span>
+            <span className="text-[#7A9988] font-medium">Massage Centre in Hadapsar</span>
           </nav>
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <MapPin className="w-3.5 h-3.5 text-[#7A9988]" />
-            <span>Maharana Pratap Nagar (Zone 1 & 2), Bhopal</span>
+            <span>Sade Satra Nali, Hadapsar, Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            Premier Massage Centre in MP Nagar, Bhopal
+            Premier Massage Centre in Hadapsar, Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
-            Welcome to <strong>Nandini Spa</strong>, Bhopal’s highest-rated sanctuary for certified bodywork and therapeutic massage in MP Nagar. 
-            Located minutes from Habibganj (Rani Kamlapati) Station, we offer private luxury suites, ensuite rainfall showers, 
+            Welcome to <strong>Nandini Spa</strong>, Pune’s highest-rated sanctuary for certified bodywork and therapeutic massage in Hadapsar. 
+            Located at Rohan Plaza above Aarambh Banquet Hall, we offer private luxury suites, ensuite rainfall showers, 
             and authentic anatomical therapies designed for genuine physical renewal.
           </p>
 
@@ -148,13 +148,13 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
           <div className="p-3">
             <MapPin className="w-6 h-6 text-[#446353] mx-auto mb-1.5" />
-            <div className="text-xs font-semibold text-[#28231D]">MP Nagar Zone 1 & 2</div>
-            <div className="text-[11px] text-[#685F53]">Heart of Bhopal's commercial district</div>
+            <div className="text-xs font-semibold text-[#28231D]">Sade Satra Nali, Hadapsar</div>
+            <div className="text-[11px] text-[#685F53]">Rohan Plaza, C 301, DP Rd</div>
           </div>
           <div className="p-3">
             <Navigation className="w-6 h-6 text-[#446353] mx-auto mb-1.5" />
-            <div className="text-xs font-semibold text-[#28231D]">Rani Kamlapati Station</div>
-            <div className="text-[11px] text-[#685F53]">Convenient ~1 km from Habibganj station</div>
+            <div className="text-xs font-semibold text-[#28231D]">Above Aarambh Banquet Hall</div>
+            <div className="text-[11px] text-[#685F53]">Easy access from Amanora Park</div>
           </div>
           <div className="p-3">
             <Clock className="w-6 h-6 text-[#446353] mx-auto mb-1.5" />
@@ -169,25 +169,25 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
         </div>
       </section>
 
-      {/* Why Choose Nandini Spa in MP Nagar */}
+      {/* Why Choose Nandini Spa in Hadapsar */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">
             <div className="text-xs font-semibold uppercase tracking-widest text-[#446353]">
-              Bhopal Local Landmark Authority
+              Pune Local Landmark Authority
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight leading-tight">
-              Why Nandini Spa is the Top-Ranked Massage Centre in MP Nagar
+              Why Nandini Spa is the Top-Ranked Massage Centre in Hadapsar
             </h2>
             <p className="text-sm sm:text-base text-[#685F53] leading-relaxed">
-              Maharana Pratap Nagar (MP Nagar) is the bustling commercial and financial heartbeat of Bhopal. 
-              Between long corporate work hours, highway commuting, and business travel, physical exhaustion accumulates rapidly. 
-              <strong>Nandini Spa</strong> was established in MP Nagar to provide an accessible, world-class sanctuary where guests can decompress in complete peace.
+              Hadapsar is one of Pune’s most vibrant residential and commercial hubs. 
+              Between long corporate work hours, commuting, and busy schedules, physical exhaustion accumulates rapidly. 
+              <strong>Nandini Spa</strong> was established in Hadapsar to provide an accessible, world-class sanctuary where guests can decompress in complete peace.
             </p>
             <p className="text-sm sm:text-base text-[#685F53] leading-relaxed">
               Unlike generic massage parlours, Nandini Spa upholds strict hospital-grade hygiene, verified master practitioners, 
               single-origin botanical oils, and private en-suite rainfall showers in every room. 
-              Whether you are a local resident of MP Nagar, Arera Colony, or Shivaji Nagar, or staying at Courtyard by Marriott or Taj Lakefront, 
+              Whether you are a local resident of Hadapsar, Sade Satra Nali, Keshav Nagar, or Amanora Park, 
               our concierge delivers discreet, professional care throughout the day.
             </p>
 
@@ -218,16 +218,22 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
                 <span>{BUSINESS_CONFIG.streetAddressPlaceholder}</span>
               </div>
               <div>
-                <span className="font-semibold text-[#28231D] block">Nearest Railway Station:</span>
-                <span>Habibganj (Rani Kamlapati) Station (~1.5 km)</span>
+                <span className="font-semibold text-[#28231D] block">Landmark:</span>
+                <span>Above Aarambh Banquet Hall, DP Road</span>
               </div>
               <div>
                 <span className="font-semibold text-[#28231D] block">Geo Coordinates:</span>
-                <span>23.2312° N, 77.4331° E</span>
+                <span>{BUSINESS_CONFIG.maps.latitude.toFixed(4)}° N, {BUSINESS_CONFIG.maps.longitude.toFixed(4)}° E</span>
               </div>
               <div>
                 <span className="font-semibold text-[#28231D] block">Operating Hours:</span>
                 <span className="text-[#446353] font-semibold">Open Daily: 9:00 AM – 10:00 PM (Monday – Sunday)</span>
+              </div>
+              <div>
+                <span className="font-semibold text-[#28231D] block">Official Email:</span>
+                <a href={`mailto:${BUSINESS_CONFIG.email}`} className="text-[#446353] font-semibold hover:underline">
+                  {BUSINESS_CONFIG.email}
+                </a>
               </div>
               <div>
                 <span className="font-semibold text-[#28231D] block">Reservations & Concierge:</span>
@@ -258,12 +264,12 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
         </div>
       </section>
 
-      {/* Popular Therapies in MP Nagar */}
+      {/* Popular Therapies in Hadapsar */}
       <section className="py-16 bg-[#F3EFE6] border-y border-[#E3DACD] px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-              Available at MP Nagar Sanctuary
+              Available at Hadapsar Sanctuary
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
               Popular Spa & Massage Therapies
@@ -322,37 +328,37 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="bg-white rounded-xl p-8 border border-[#E3DACD] shadow-xs">
           <h2 className="font-serif text-2xl font-normal text-[#28231D] mb-4">
-            Serving Bhopal’s Prime Localities
+            Serving Hadapsar & Nearby Pune Localities
           </h2>
           <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed mb-6">
-            Nandini Spa in MP Nagar is within easy driving and transit reach from every prominent sector of Bhopal:
+            Nandini Spa in Hadapsar is within easy reach from neighboring areas in East Pune:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="p-4 rounded-lg bg-[#FAF7F2] border border-[#E3DACD]">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">Commercial Hub</span>
-              <span className="text-sm font-medium text-[#28231D]">MP Nagar Zone 1 & 2</span>
-              <p className="text-[11px] text-[#685F53] mt-1">Walking distance from DB Mall and banks.</p>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Exact Building</span>
+              <span className="text-sm font-medium text-[#28231D]">Rohan Plaza, C 301</span>
+              <p className="text-[11px] text-[#685F53] mt-1">Above Aarambh Banquet Hall, DP Rd.</p>
             </div>
             <div className="p-4 rounded-lg bg-[#FAF7F2] border border-[#E3DACD]">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">Transit Gateway</span>
-              <span className="text-sm font-medium text-[#28231D]">Rani Kamlapati Station</span>
-              <p className="text-[11px] text-[#685F53] mt-1">Convenient 3-minute transit for arrivals.</p>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Neighborhood</span>
+              <span className="text-sm font-medium text-[#28231D]">Sade Satra Nali</span>
+              <p className="text-[11px] text-[#685F53] mt-1">Near Umang Hospital, Hadapsar.</p>
             </div>
             <div className="p-4 rounded-lg bg-[#FAF7F2] border border-[#E3DACD]">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">Residential Enclave</span>
-              <span className="text-sm font-medium text-[#28231D]">Arera Colony & 10 No. Market</span>
-              <p className="text-[11px] text-[#685F53] mt-1">Quick 5-minute commute via Link Road.</p>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Nearby Area</span>
+              <span className="text-sm font-medium text-[#28231D]">Amanora Park</span>
+              <p className="text-[11px] text-[#685F53] mt-1">Convenient access behind Amanora Park.</p>
             </div>
             <div className="p-4 rounded-lg bg-[#FAF7F2] border border-[#E3DACD]">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">Administrative Center</span>
-              <span className="text-sm font-medium text-[#28231D]">Shivaji Nagar & Vallabh Bhawan</span>
-              <p className="text-[11px] text-[#685F53] mt-1">Direct access via Chetak Bridge & 6 No.</p>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Nearby Locality</span>
+              <span className="text-sm font-medium text-[#28231D]">Keshav Nagar</span>
+              <p className="text-[11px] text-[#685F53] mt-1">Direct DP Road connectivity in Hadapsar.</p>
             </div>
           </div>
 
           <div className="mt-8 pt-6 border-t border-[#E3DACD] flex flex-wrap items-center justify-between gap-4">
             <span className="text-xs text-[#685F53]">
-              Need specific directions or parking guidance? Call our MP Nagar concierge:
+              Need specific directions or parking guidance? Call our Hadapsar concierge:
             </span>
             <div className="flex items-center gap-3">
               <a
@@ -380,7 +386,7 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
               Local Guidance
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-              Frequently Asked Questions — MP Nagar Bhopal
+              Frequently Asked Questions — Hadapsar, Pune
             </h2>
           </div>
 
@@ -408,10 +414,10 @@ export const MassageCentreMpNagarPage: React.FC<MassageCentreMpNagarPageProps> =
                 Verified Google Business Profile Location
               </div>
               <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-normal tracking-tight">
-                Google Maps Pin — Nandini Spa Bhopal
+                Google Maps Pin — Nandini Spa Pune
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                Use the interactive map below or launch turn-by-turn driving instructions to reach our sanctuary in MP Nagar, Bhopal.
+                Use the interactive map below or launch turn-by-turn driving instructions to reach our sanctuary at Rohan Plaza, Sade Satra Nali, Hadapsar, Pune.
               </p>
             </div>
             <div className="flex items-center gap-3 shrink-0">

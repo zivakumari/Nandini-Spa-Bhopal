@@ -432,7 +432,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 'nt-1',
     author: 'Sunil Rao',
-    locality: 'Arera Colony, Bhopal',
+    locality: 'Hadapsar, Pune',
     treatment: 'Kinetic Muscle Reset & Deep Tissue',
     rating: 5,
     date: 'October 2026',
@@ -442,7 +442,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 'nt-2',
     author: 'Meera Deshmukh',
-    locality: 'Shyamla Hills, Bhopal',
+    locality: 'Keshav Nagar, Pune',
     treatment: 'Authentic Shirodhara & Golden Abhyanga',
     rating: 5,
     date: 'September 2026',
@@ -452,7 +452,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 'nt-3',
     author: 'Dev & Natasha Malhotra',
-    locality: 'Kolar Road, Bhopal',
+    locality: 'Amanora Park, Pune',
     treatment: 'Nandini Sanctuary Couples Haven',
     rating: 5,
     date: 'August 2026',

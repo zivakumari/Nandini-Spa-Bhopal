@@ -21,10 +21,10 @@ export const GoogleMapsEmbed: React.FC<GoogleMapsEmbedProps> = ({
   const [hasLoadError, setHasLoadError] = useState(false);
 
   const displayAddress = BUSINESS_CONFIG.isExactStreetAddressConfigured
-    ? `${BUSINESS_CONFIG.streetAddressPlaceholder}, ${BUSINESS_CONFIG.city}, ${BUSINESS_CONFIG.state}`
+    ? BUSINESS_CONFIG.streetAddressPlaceholder
     : `${BUSINESS_CONFIG.city}, ${BUSINESS_CONFIG.state}, ${BUSINESS_CONFIG.country} (${BUSINESS_CONFIG.streetAddressPlaceholder})`;
 
-  // Official verified Google Maps Embed URL for Nandini Spa, Bhopal
+  // Official verified Google Maps Embed URL for Nandini Spa, Hadapsar, Pune
   const effectiveEmbedUrl = BUSINESS_CONFIG.maps.embedUrl;
 
   const handleCopyAddress = () => {

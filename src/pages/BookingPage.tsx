@@ -112,11 +112,11 @@ export const BookingPage: React.FC = () => {
           </nav>
 
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-2">
-            Sanctuary Reservations · Bhopal
+            Sanctuary Reservations · Pune
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal tracking-tight text-[#FAF7F2]">
-            Reserve Your Spa Sanctuary Appointment in Bhopal
+            Reserve Your Spa Sanctuary Appointment in Pune
           </h1>
 
           <p className="mt-3 text-sm sm:text-base text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
@@ -430,7 +430,7 @@ export const BookingPage: React.FC = () => {
 
                 {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
                   <a
-                    href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to book an appointment.')}`}
+                    href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to book an appointment.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackWhatsAppClick('booking_sidebar')}
@@ -451,7 +451,7 @@ export const BookingPage: React.FC = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <h2 className="font-serif text-2xl text-[#28231D]">
-              Our Sanctuary Location in Bhopal
+              Our Sanctuary Location in Pune
             </h2>
             <p className="text-xs sm:text-sm text-[#685F53] mt-1">
               {BUSINESS_CONFIG.streetAddressPlaceholder}

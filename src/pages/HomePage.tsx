@@ -61,7 +61,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1280&q=80"
             srcSet="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=640&q=75 640w, https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1024&q=80 1024w, https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80 1600w"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1600px"
-            alt="Nandini Spa peaceful treatment suite in Bhopal"
+            alt="Nandini Spa peaceful treatment suite in Pune"
             referrerPolicy="no-referrer"
             loading="eager"
             fetchPriority="high"
@@ -86,14 +86,14 @@ export const HomePage: React.FC<HomePageProps> = ({
 
             {/* Display Headline */}
             <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-[1.18] sm:leading-[1.15] text-balance">
-              Best Spa in Bhopal — Sanctuary of Restorative Bodywork & Luxury Wellness
+              Best Spa in Pune — Sanctuary of Restorative Bodywork & Luxury Wellness
             </h1>
 
             {/* Value Proposition */}
             <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] leading-relaxed font-light">
               Release accumulated fatigue and rediscover deep bodily equilibrium. 
               Experience anatomical musculoskeletal therapy, heated volcanic stones, 
-              and authentic Vedic rituals in tranquil, private climate-controlled suites in MP Nagar.
+              and authentic Vedic rituals in tranquil, private climate-controlled suites in Hadapsar, Pune.
             </p>
 
             {/* CTA Group: Reserve Appointment + Explore Treatments */}
@@ -138,7 +138,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="text-xs text-[#7A9988] mt-0.5">Certified Bodywork Practitioners</div>
           </div>
           <div>
-            <div className="font-serif text-2xl font-bold text-[#FAF7F2]">Bhopal</div>
+            <div className="font-serif text-2xl font-bold text-[#FAF7F2]">Pune</div>
             <div className="text-xs text-[#7A9988] mt-0.5">Centrally Situated Retreat</div>
           </div>
         </div>
@@ -153,7 +153,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="relative rounded-xl overflow-hidden shadow-lg aspect-4/3 sm:aspect-5/4 bg-[#F3EFE6] border border-[#E3DACD]">
               <img
                 src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
-                alt="Therapist preparing restorative bodywork at Nandini Spa Bhopal"
+                alt="Therapist preparing restorative bodywork at Nandini Spa Pune"
                 loading="lazy"
                 width="800"
                 height="600"
@@ -175,14 +175,14 @@ export const HomePage: React.FC<HomePageProps> = ({
           {/* Prose Column */}
           <div className="lg:col-span-7 flex flex-col items-start">
             <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-              Our Bhopal Retreat
+              Our Pune Retreat
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight text-balance">
               Where Evidence-Informed Bodywork Meets Deep Tranquility
             </h2>
             <p className="mt-5 text-sm sm:text-base text-[#685F53] leading-relaxed">
               At <strong>{BUSINESS_CONFIG.brandName}</strong>, we approach wellness as a harmonious balance of 
-              musculoskeletal therapy and tranquil sensory stillness. Nestled in Bhopal, our retreat provides 
+              musculoskeletal therapy and tranquil sensory stillness. Nestled in Hadapsar, Pune, our retreat provides 
               an ambient sanctuary where the pressures of modern schedules give way to warm aromatic waters, 
               custom acoustic soundscapes, and deliberate therapeutic touch.
             </p>
@@ -206,7 +206,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* Popular Local Search Destinations in Bhopal */}
+      {/* Popular Local Search Destinations in Pune */}
       <section className="py-12 bg-white border-y border-[#E3DACD] px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mx-auto text-center mb-8">
@@ -214,7 +214,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               Popular Local Wellness Searches
             </div>
             <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-normal tracking-tight">
-              Specialized Spa & Bodywork Sanctuaries in Bhopal
+              Specialized Spa & Bodywork Sanctuaries in Pune
             </h2>
           </div>
 
@@ -231,7 +231,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <ArrowRight className="w-4 h-4 text-[#7A9988] group-hover:translate-x-1 transition-transform" />
                 </div>
                 <h3 className="font-serif text-xl font-medium text-[#28231D] mb-2 group-hover:text-[#446353] transition-colors">
-                  Full Body Massage Bhopal
+                  Full Body Massage Pune
                 </h3>
                 <p className="text-xs text-[#685F53] leading-relaxed">
                   Targeted kinetic deep tissue, Swedish effleurage & volcanic basalt stones for back and shoulder tension.
@@ -254,7 +254,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <ArrowRight className="w-4 h-4 text-[#7A9988] group-hover:translate-x-1 transition-transform" />
                 </div>
                 <h3 className="font-serif text-xl font-medium text-[#28231D] mb-2 group-hover:text-[#446353] transition-colors">
-                  Couple Spa Bhopal
+                  Couple Spa Pune
                 </h3>
                 <p className="text-xs text-[#685F53] leading-relaxed">
                   Private VIP suite seclusion, side-by-side synchronized massages, floral foot soak & artisan herbal teas.
@@ -277,14 +277,14 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <ArrowRight className="w-4 h-4 text-[#7A9988] group-hover:translate-x-1 transition-transform" />
                 </div>
                 <h3 className="font-serif text-xl font-medium text-[#28231D] mb-2 group-hover:text-[#446353] transition-colors">
-                  Luxury Spa Bhopal
+                  Luxury Spa Pune
                 </h3>
                 <p className="text-xs text-[#685F53] leading-relaxed">
                   Sound-damped private suites, en-suite rainfall showers, certified kinesiologists & authentic Shirodhara.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-[#E3DACD]/50 text-xs font-semibold text-[#C89D66]">
-                MP Nagar Sanctuary · Learn More →
+                Hadapsar Sanctuary · Learn More →
               </div>
             </Link>
           </div>
@@ -451,7 +451,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               Guest Experiences
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-              Testimonials from Bhopal Guests
+              Testimonials from Pune Guests
             </h2>
             <p className="mt-3 text-sm text-[#685F53]">
               Real feedback from guests who trust Nandini Spa for physical recovery and inner peace.
@@ -492,20 +492,20 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-8">
           <div className="lg:col-span-6">
             <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-              Bhopal Spa & Official Location · MP Nagar
+              Pune Spa & Official Location · Hadapsar
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-              Visit Nandini Spa in MP Nagar, Bhopal
+              Visit Nandini Spa in Hadapsar, Pune
             </h2>
             <p className="mt-4 text-sm text-[#685F53] leading-relaxed">
-              Centrally situated in Maharana Pratap Nagar (MP Nagar), Bhopal, Nandini Spa is the city's premier wellness destination. 
+              Centrally situated at Rohan Plaza, Sade Satra Nali, Hadapsar, Pune, Nandini Spa is the city's premier wellness destination. 
               Explore our specialized branches of care including{' '}
               <Link to="/full-body-massage" className="text-[#446353] font-medium hover:underline">
-                Full Body Massage in Bhopal
+                Full Body Massage in Pune
               </Link>
               , private VIP suites for{' '}
               <Link to="/couple-spa" className="text-[#446353] font-medium hover:underline">
-                Couple Spa Bhopal
+                Couple Spa Pune
               </Link>
               , classical{' '}
               <Link to="/swedish-massage" className="text-[#446353] font-medium hover:underline">
@@ -517,11 +517,11 @@ export const HomePage: React.FC<HomePageProps> = ({
               </Link>
               , and traditional{' '}
               <Link to="/thai-massage" className="text-[#446353] font-medium hover:underline">
-                Thai Massage in Bhopal
+                Thai Massage in Pune
               </Link>
-              . Conveniently located near Habibganj (Rani Kamlapati) Railway Station, DB City Mall, and Arera Colony at our dedicated{' '}
+              . Conveniently located above Aarambh Banquet Hall on DP Road near Amanora Park at our dedicated{' '}
               <Link to="/massage-centre-mp-nagar" className="text-[#446353] font-medium hover:underline font-semibold">
-                Massage Centre in MP Nagar
+                Massage Centre in Hadapsar
               </Link>
               .
             </p>
@@ -588,7 +588,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
                 <a
-                  href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about spa appointments in Bhopal.")}`}
+                  href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about spa appointments in Hadapsar, Pune.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackWhatsAppClick('home_location_section')}

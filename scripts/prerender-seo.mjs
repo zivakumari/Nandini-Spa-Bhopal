@@ -16,43 +16,43 @@ const BASE_URL = (process.env.VITE_SITE_URL || 'https://www.nandinispa.online').
 
 const NAP_DETAILS = {
   name: 'Nandini Spa',
-  streetAddress: '22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar',
-  addressLocality: 'Bhopal',
-  addressRegion: 'Madhya Pradesh',
-  postalCode: '462011',
+  streetAddress: 'Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar',
+  addressLocality: 'Pune',
+  addressRegion: 'Maharashtra',
+  postalCode: '411028',
   country: 'IN',
   phone: '+91 90604 33848',
   phoneTel: '+919060433848',
-  email: 'anilbhai00555@gmail.com',
+  email: 'sannybhai0088@gmail.com',
   hours: 'Open Daily: 9:00 AM – 10:00 PM (Monday – Sunday)',
-  latitude: 23.231228599999998,
-  longitude: 77.43317379999999,
-  mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=22%2C+Ram+Gopal+Maheshwari+Marg%2C+Near+City+Bank%2C+Indira+Press+Complex%2C+Zone-I%2C+Maharana+Pratap+Nagar%2C+Bhopal%2C+Madhya+Pradesh+462011%2C+India',
-  embedUrl: 'https://maps.google.com/maps?q=22%2C%20Ram%20Gopal%20Maheshwari%20Marg%2C%20Near%20City%20Bank%2C%20Indira%20Press%20Complex%2C%20Zone-I%2C%20Maharana%20Pratap%20Nagar%2C%20Bhopal%2C%20Madhya%20Pradesh%20462011%2C%20India&t=&z=16&ie=UTF8&iwloc=B&output=embed',
+  latitude: 18.5089,
+  longitude: 73.9260,
+  mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Rohan+Plaza%2C+C+301%2C+DP+Rd%2C+above+Aarambh+Banquet+Hall%2C+Sade+Satra+Nali%2C+Hadapsar%2C+Pune%2C+Maharashtra+411028',
+  embedUrl: 'https://maps.google.com/maps?q=Rohan%20Plaza%2C%20C%20301%2C%20DP%20Rd%2C%20above%20Aarambh%20Banquet%20Hall%2C%20Sade%20Satra%20Nali%2C%20Hadapsar%2C%20Pune%2C%20Maharashtra%20411028&t=&z=16&ie=UTF8&iwloc=B&output=embed',
 };
 
 const routes = [
   {
     path: '/',
     outputPath: path.join(distDir, 'index.html'),
-    title: 'Best Spa in Bhopal | Luxury Body Massage Centre in MP Nagar',
-    description: 'Experience the best spa in Bhopal at Nandini Spa, MP Nagar. Therapeutic full body massage, luxury couple spa & private suites. Call +91 90604 33848!',
-    h1: 'Best Spa in Bhopal — Luxury Body Massage & Wellness Sanctuary',
+    title: 'Best Spa in Pune | Luxury Body Massage Centre in Hadapsar',
+    description: 'Experience the best spa in Pune at Nandini Spa, Hadapsar. Therapeutic full body massage, luxury couple spa & private suites. Call +91 90604 33848!',
+    h1: 'Best Spa in Pune — Luxury Body Massage & Wellness Sanctuary',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Therapeutic musculoskeletal bodywork, hydrothermal volcanic basalt stones, and authentic Ayurvedic rituals in private climate-controlled suites in MP Nagar, Bhopal.',
+    summary: 'Therapeutic musculoskeletal bodywork, hydrothermal volcanic basalt stones, and authentic Ayurvedic rituals in private climate-controlled suites in Hadapsar, Pune.',
     faqs: [
       {
-        q: 'Where is Nandini Spa located in Bhopal?',
-        a: 'Nandini Spa is located at 22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011 (Coordinates: 23.2312, 77.4331), conveniently accessible near Habibganj (Rani Kamlapati Railway Station) and DB City Mall.',
+        q: 'Where is Nandini Spa located in Pune?',
+        a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
       },
       {
-        q: 'What are the operating hours of Nandini Spa Bhopal?',
+        q: 'What are the operating hours of Nandini Spa Pune?',
         a: 'Nandini Spa is open daily from 9:00 AM to 10:00 PM Monday through Sunday to accommodate business travelers, hotel guests, and local residents.',
       },
       {
-        q: 'How can I book an appointment at Nandini Spa Bhopal?',
-        a: 'You can book online at https://www.nandinispa.online/booking, call our concierge at +91 90604 33848, or message us on WhatsApp for instant booking confirmations.',
+        q: 'How can I book an appointment at Nandini Spa Pune?',
+        a: 'You can book online at https://www.nandinispa.online/booking, call our concierge at +91 90604 33848, email sannybhai0088@gmail.com, or message us on WhatsApp.',
       },
     ],
     structuredData: [
@@ -61,9 +61,9 @@ const routes = [
         '@type': 'WebSite',
         '@id': `${BASE_URL}/#website`,
         name: 'Nandini Spa',
-        alternateName: 'Nandini Spa Bhopal',
+        alternateName: 'Nandini Spa Pune',
         url: `${BASE_URL}/`,
-        description: 'An exquisite restorative wellness and spa sanctuary in Bhopal, Madhya Pradesh.',
+        description: 'An exquisite restorative wellness and spa sanctuary in Hadapsar, Pune, Maharashtra.',
         inLanguage: 'en-IN',
         publisher: {
           '@id': `${BASE_URL}/#spa`,
@@ -74,8 +74,8 @@ const routes = [
         '@type': ['DaySpa', 'HealthAndBeautyBusiness'],
         '@id': `${BASE_URL}/#spa`,
         name: 'Nandini Spa',
-        alternateName: 'Nandini Spa & Wellness Sanctuary Bhopal',
-        description: 'An exquisite restorative wellness and spa sanctuary in Bhopal, Madhya Pradesh. Uniting therapeutic deep-tissue bodywork, warm basalt stone care, authentic Ayurvedic rituals, and calming botanical aromatherapy in quiet, climate-controlled suites.',
+        alternateName: 'Nandini Spa & Wellness Sanctuary Pune',
+        description: 'An exquisite restorative wellness and spa sanctuary in Hadapsar, Pune, Maharashtra. Uniting therapeutic deep-tissue bodywork, warm basalt stone care, authentic Ayurvedic rituals, and calming botanical aromatherapy in quiet, climate-controlled suites.',
         url: `${BASE_URL}/`,
         telephone: NAP_DETAILS.phoneTel,
         email: NAP_DETAILS.email,
@@ -93,7 +93,7 @@ const routes = [
           streetAddress: NAP_DETAILS.streetAddress,
           addressLocality: NAP_DETAILS.addressLocality,
           addressRegion: NAP_DETAILS.addressRegion,
-          ...(NAP_DETAILS.postalCode ? { postalCode: NAP_DETAILS.postalCode } : {}),
+          postalCode: NAP_DETAILS.postalCode,
           addressCountry: NAP_DETAILS.country,
         },
         geo: {
@@ -115,10 +115,11 @@ const routes = [
           },
         ],
         areaServed: [
-          { '@type': 'AdministrativeArea', name: 'Bhopal' },
-          { '@type': 'AdministrativeArea', name: 'Maharana Pratap Nagar' },
-          { '@type': 'AdministrativeArea', name: 'Arera Colony' },
-          { '@type': 'AdministrativeArea', name: 'Shivaji Nagar' },
+          { '@type': 'AdministrativeArea', name: 'Pune' },
+          { '@type': 'AdministrativeArea', name: 'Hadapsar' },
+          { '@type': 'AdministrativeArea', name: 'Sade Satra Nali' },
+          { '@type': 'AdministrativeArea', name: 'Keshav Nagar' },
+          { '@type': 'AdministrativeArea', name: 'Amanora Park' },
         ],
       },
     ],
@@ -126,12 +127,12 @@ const routes = [
   {
     path: '/about',
     outputPath: path.join(distDir, 'about', 'index.html'),
-    title: 'About Nandini Spa Bhopal | Master Therapists & Sanctuary Ethos',
-    description: 'Discover Nandini Spa in MP Nagar, Bhopal. Learn about our master kinesiology therapists, 100% private sound-damped suites & pure organic botanical standards.',
-    h1: 'About Nandini Spa Sanctuary in Bhopal',
+    title: 'About Nandini Spa Pune | Master Therapists & Sanctuary Ethos',
+    description: 'Discover Nandini Spa in Hadapsar, Pune. Learn about our master kinesiology therapists, 100% private sound-damped suites & pure organic botanical standards.',
+    h1: 'About Nandini Spa Sanctuary in Pune',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'index, follow',
-    summary: 'Founded on the conviction that authentic wellness requires thoughtful anatomical care, unadulterated botanicals, and total sensory calm in MP Nagar, Bhopal.',
+    summary: 'Founded on the conviction that authentic wellness requires thoughtful anatomical care, unadulterated botanicals, and total sensory calm in Hadapsar, Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'About Us', path: '/about' },
@@ -142,8 +143,8 @@ const routes = [
         '@type': 'AboutPage',
         '@id': `${BASE_URL}/about#webpage`,
         url: `${BASE_URL}/about`,
-        name: 'About Nandini Spa Bhopal',
-        description: 'Learn about Nandini Spa Bhopal, certified master kinesiologists, private suites, and organic botanical care in MP Nagar.',
+        name: 'About Nandini Spa Pune',
+        description: 'Learn about Nandini Spa Pune, certified master kinesiologists, private suites, and organic botanical care in Hadapsar.',
         isPartOf: { '@id': `${BASE_URL}/#website` },
       },
       {
@@ -159,9 +160,9 @@ const routes = [
   {
     path: '/services',
     outputPath: path.join(distDir, 'services', 'index.html'),
-    title: 'Spa Services & Pricing in Bhopal | Nandini Spa Treatment Menu',
-    description: 'Explore our complete spa treatment menu & transparent INR tariffs in Bhopal. Deep tissue therapy, warm volcanic basalt stones, Vedic Shirodhara, herbal potli & couples packages.',
-    h1: 'Restorative Spa Therapies & Treatment Tariffs in Bhopal',
+    title: 'Spa Services & Massage Pricing Pune | Nandini Spa Menu',
+    description: 'Explore spa services and transparent massage prices in Pune at Nandini Spa. Full body massage, Swedish, Thai & couple packages from ₹1,799. Book online!',
+    h1: 'Restorative Spa Therapies & Treatment Tariffs in Pune',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'index, follow',
     summary: 'Explore our curated menu of musculoskeletal bodywork, hydrothermal stone care, and organic cellular facials with transparent tariffs in INR (₹).',
@@ -175,7 +176,7 @@ const routes = [
         a: 'We provide single-use organic modesty undergarments, plush waffle robes, and sanitized slippers. During your session, you are fully draped with freshly warmed towels, uncovering only the specific muscle area being treated.',
       },
       {
-        q: 'How early should I arrive in Bhopal?',
+        q: 'How early should I arrive in Pune?',
         a: 'Please arrive 15 minutes prior to your scheduled reservation to unwind in our hydro-reflection lounge with a welcoming tisane and complete your wellness diagnostic sheet.',
       },
       {
@@ -210,7 +211,7 @@ const routes = [
           },
           {
             '@type': 'Question',
-            name: 'How early should I arrive in Bhopal?',
+            name: 'How early should I arrive in Pune?',
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Please arrive 15 minutes prior to your scheduled reservation to unwind in our hydro-reflection lounge with a welcoming tisane and complete your wellness diagnostic sheet.',
@@ -223,27 +224,27 @@ const routes = [
   {
     path: '/massage-centre-mp-nagar',
     outputPath: path.join(distDir, 'massage-centre-mp-nagar', 'index.html'),
-    title: 'Massage Centre in MP Nagar Bhopal | Nandini Spa Sanctuary',
-    description: 'Visit Nandini Spa, the premier massage centre in MP Nagar, Bhopal. Near Habibganj (Rani Kamlapati) Station & DB City Mall. Private luxury suites. Call now!',
-    h1: 'Premier Massage Centre in MP Nagar, Bhopal — Nandini Spa Sanctuary',
+    title: 'Massage Centre in Hadapsar Pune | Nandini Spa Sanctuary',
+    description: 'Visit Nandini Spa, the premier massage centre in Hadapsar, Pune at Rohan Plaza, Sade Satra Nali. Private luxury suites. Call +91 90604 33848!',
+    h1: 'Premier Massage Centre in Hadapsar, Pune — Nandini Spa Sanctuary',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Centrally located massage centre in Maharana Pratap Nagar, Bhopal near Rani Kamlapati Station. Featuring certified master bodyworkers, ensuite rainfall showers, and restorative care.',
+    summary: 'Centrally located massage centre at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
-      { name: 'Massage Centre MP Nagar', path: '/massage-centre-mp-nagar' },
+      { name: 'Massage Centre Hadapsar', path: '/massage-centre-mp-nagar' },
     ],
     faqs: [
       {
-        q: 'Where is Nandini Spa located in MP Nagar, Bhopal?',
-        a: 'Nandini Spa is situated at 22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011 (Coordinates: 23.2312, 77.4331), close to Habibganj (Rani Kamlapati) Station and DB City Mall.',
+        q: 'Where is Nandini Spa located in Hadapsar, Pune?',
+        a: 'Nandini Spa is situated at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
       },
       {
-        q: 'What are the operating hours of Nandini Spa in MP Nagar?',
+        q: 'What are the operating hours of Nandini Spa in Hadapsar?',
         a: 'Nandini Spa is open daily from 9:00 AM to 10:00 PM Monday through Sunday.',
       },
       {
-        q: 'What services are offered at Nandini Spa MP Nagar?',
+        q: 'What services are offered at Nandini Spa Hadapsar?',
         a: 'We offer therapeutic Full Body Massage, Swedish Massage, Aromatherapy, Traditional Thai Massage, Basalt Stone Therapy, and VIP Couple Spa packages.',
       },
     ],
@@ -251,8 +252,8 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': ['DaySpa', 'HealthAndBeautyBusiness'],
-        name: 'Nandini Spa — Massage Centre in MP Nagar Bhopal',
-        description: 'Premier massage centre in MP Nagar Bhopal offering full body massage, couple spa, Swedish & Thai bodywork in private luxury suites.',
+        name: 'Nandini Spa — Massage Centre in Hadapsar Pune',
+        description: 'Premier massage centre in Hadapsar, Pune offering full body massage, couple spa, Swedish & Thai bodywork in private luxury suites.',
         url: `${BASE_URL}/massage-centre-mp-nagar`,
         telephone: NAP_DETAILS.phoneTel,
         email: NAP_DETAILS.email,
@@ -277,7 +278,7 @@ const routes = [
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
-          { '@type': 'ListItem', position: 2, name: 'Massage Centre MP Nagar', item: `${BASE_URL}/massage-centre-mp-nagar` },
+          { '@type': 'ListItem', position: 2, name: 'Massage Centre Hadapsar', item: `${BASE_URL}/massage-centre-mp-nagar` },
         ],
       },
     ],
@@ -285,20 +286,20 @@ const routes = [
   {
     path: '/full-body-massage',
     outputPath: path.join(distDir, 'full-body-massage', 'index.html'),
-    title: 'Full Body Massage in Bhopal | Best Body Massage Centre MP Nagar',
-    description: 'Looking for full body massage in Bhopal? Nandini Spa MP Nagar offers deep tissue, Swedish & Balinese bodywork in private ensuite suites from ₹2,499. Call now!',
-    h1: 'Therapeutic Full Body Massage in Bhopal — Deep Tissue & Swedish Bodywork',
+    title: 'Full Body Massage in Pune | Best Body Massage Centre Hadapsar',
+    description: 'Looking for full body massage in Pune? Nandini Spa Hadapsar offers deep tissue, Swedish & Balinese bodywork in private ensuite suites from ₹2,499. Call now!',
+    h1: 'Therapeutic Full Body Massage in Pune — Deep Tissue & Swedish Bodywork',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Precision trigger-point therapy, myofascial release, heated basalt stones, and organic botanical massage in private climate suites in MP Nagar, Bhopal.',
+    summary: 'Precision trigger-point therapy, myofascial release, heated basalt stones, and organic botanical massage in private climate suites in Hadapsar, Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Full Body Massage Bhopal', path: '/full-body-massage' },
+      { name: 'Full Body Massage Pune', path: '/full-body-massage' },
     ],
     faqs: [
       {
-        q: 'What is included in a full body massage session at Nandini Spa Bhopal?',
+        q: 'What is included in a full body massage session at Nandini Spa Pune?',
         a: 'Every full body massage includes a preliminary muscular posture check, a warm floral foot soak, custom-blended organic carrier oils, full anatomical manipulation from neck to toes in a private climate-controlled suite, ensuite hot rainfall shower amenities, and a soothing herbal tisane.',
       },
       {
@@ -310,16 +311,16 @@ const routes = [
         a: 'Your modesty and comfort are our absolute priority. We provide sterile single-use disposable undergarments, plush waffle robes, and sanitized slippers. During therapy, you remain fully draped under freshly autoclaved warm towels.',
       },
       {
-        q: 'Where in Bhopal is Nandini Spa located for body massage appointments?',
-        a: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh, easily accessible for treatments.',
+        q: 'Where in Pune is Nandini Spa located for body massage appointments?',
+        a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
       },
     ],
     structuredData: [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Full Body Massage in Bhopal',
-        description: 'Looking for the best full body massage in Bhopal? Nandini Spa in MP Nagar provides expert deep tissue, Swedish stress recovery & Balinese massage.',
+        name: 'Full Body Massage in Pune',
+        description: 'Looking for full body massage in Pune? Nandini Spa Hadapsar offers deep tissue, Swedish & Balinese massage.',
         url: `${BASE_URL}/full-body-massage`,
         provider: {
           '@type': 'DaySpa',
@@ -328,7 +329,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -342,7 +343,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Full Body Massage Bhopal', item: `${BASE_URL}/full-body-massage` },
+          { '@type': 'ListItem', position: 3, name: 'Full Body Massage Pune', item: `${BASE_URL}/full-body-massage` },
         ],
       },
       {
@@ -351,7 +352,7 @@ const routes = [
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'What is included in a full body massage session at Nandini Spa Bhopal?',
+            name: 'What is included in a full body massage session at Nandini Spa Pune?',
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Every full body massage includes a preliminary muscular posture check, a warm floral foot soak, custom-blended organic carrier oils, full anatomical manipulation from neck to toes in a private climate-controlled suite, ensuite hot rainfall shower amenities, and a soothing herbal tisane.',
@@ -359,10 +360,10 @@ const routes = [
           },
           {
             '@type': 'Question',
-            name: 'Where in Bhopal is Nandini Spa located for body massage appointments?',
+            name: 'Where in Pune is Nandini Spa located for body massage appointments?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh.',
+              text: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
             },
           },
         ],
@@ -372,20 +373,20 @@ const routes = [
   {
     path: '/couple-spa',
     outputPath: path.join(distDir, 'couple-spa', 'index.html'),
-    title: 'Couple Spa in Bhopal | Private VIP Suite Massage | Nandini Spa',
-    description: 'Book a luxury couple spa in Bhopal at Nandini Spa MP Nagar. Private VIP suite, side-by-side synchronized massages, floral foot soaks & herbal tisanes. Reserve now!',
-    h1: 'Luxury Couple Spa in Bhopal — Private VIP Suite & Synchronized Massages',
+    title: 'Couple Spa in Pune | Private VIP Suite Massage | Nandini Spa',
+    description: 'Book a luxury couple spa in Pune at Nandini Spa Hadapsar. Private VIP suite, side-by-side synchronized massages, floral foot soaks & herbal tisanes. Reserve now!',
+    h1: 'Luxury Couple Spa in Pune — Private VIP Suite & Synchronized Massages',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Private VIP executive suite seclusion for couples in Bhopal with synchronized 75-minute therapeutic massages, rose foot soak, and private rainfall shower.',
+    summary: 'Private VIP executive suite seclusion for couples in Pune with synchronized 75-minute therapeutic massages, rose foot soak, and private rainfall shower.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Couple Spa Bhopal', path: '/couple-spa' },
+      { name: 'Couple Spa Pune', path: '/couple-spa' },
     ],
     faqs: [
       {
-        q: 'What is included in the Nandini Sanctuary Couples Haven package in Bhopal?',
+        q: 'What is included in the Nandini Sanctuary Couples Haven package in Pune?',
         a: 'The Couples Haven includes complete private VIP suite seclusion for 90 minutes, side-by-side bespoke 75-minute therapeutic massages, warm rose and mint mineral foot soak rituals, private ensuite rainfall shower amenities, and artisan herbal tisanes.',
       },
       {
@@ -397,8 +398,8 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Couple Spa in Bhopal',
-        description: 'Reconnect with our luxury couple spa in Bhopal at Nandini Spa. Private VIP suites, side-by-side synchronized massages, floral foot soaks & herbal tisanes in MP Nagar.',
+        name: 'Couple Spa in Pune',
+        description: 'Reconnect with our luxury couple spa in Pune at Nandini Spa. Private VIP suites, side-by-side synchronized massages, floral foot soaks & herbal tisanes in Hadapsar.',
         url: `${BASE_URL}/couple-spa`,
         provider: {
           '@type': 'DaySpa',
@@ -407,7 +408,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -421,7 +422,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Couple Spa Bhopal', item: `${BASE_URL}/couple-spa` },
+          { '@type': 'ListItem', position: 3, name: 'Couple Spa Pune', item: `${BASE_URL}/couple-spa` },
         ],
       },
     ],
@@ -429,23 +430,23 @@ const routes = [
   {
     path: '/luxury-spa',
     outputPath: path.join(distDir, 'luxury-spa', 'index.html'),
-    title: 'Luxury Spa in Bhopal | 5-Star Wellness Sanctuary in MP Nagar',
-    description: 'Experience Bhopal’s most refined luxury spa at Nandini Spa in MP Nagar. Private ensuite rainfall showers, sound-damped therapy suites & bespoke Ayurvedic bodywork. Call now!',
-    h1: '5-Star Luxury Spa in Bhopal — Executive Wellness & Private Suites',
+    title: 'Luxury Spa in Pune | 5-Star Wellness Sanctuary in Hadapsar',
+    description: 'Experience Pune’s finest luxury spa at Nandini Spa, Hadapsar. Acoustically damped private suites, ensuite rainfall showers & organic botanicals. Daily 9 AM – 10 PM.',
+    h1: '5-Star Luxury Spa in Pune — Executive Wellness & Private Suites',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Bhopal’s most distinguished wellness sanctuary featuring sound-damped private suites, ensuite rainfall showers, certified kinesiologists, and pure wildcrafted botanicals.',
+    summary: 'Pune’s most distinguished wellness sanctuary featuring sound-damped private suites, ensuite rainfall showers, certified kinesiologists, and pure wildcrafted botanicals.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Luxury Spa Bhopal', path: '/luxury-spa' },
+      { name: 'Luxury Spa Pune', path: '/luxury-spa' },
     ],
     structuredData: [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Luxury Spa in Bhopal',
-        description: 'Experience Bhopal’s most refined luxury spa. Private ensuite rainfall showers, sound-damped therapy suites, 100% organic botanicals & bespoke Ayurvedic bodywork in MP Nagar.',
+        name: 'Luxury Spa in Pune',
+        description: 'Experience Pune’s most refined luxury spa. Private ensuite rainfall showers, sound-damped therapy suites, 100% organic botanicals & bespoke Ayurvedic bodywork in Hadapsar.',
         url: `${BASE_URL}/luxury-spa`,
         provider: {
           '@type': 'DaySpa',
@@ -454,7 +455,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -468,7 +469,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Luxury Spa Bhopal', item: `${BASE_URL}/luxury-spa` },
+          { '@type': 'ListItem', position: 3, name: 'Luxury Spa Pune', item: `${BASE_URL}/luxury-spa` },
         ],
       },
     ],
@@ -476,37 +477,37 @@ const routes = [
   {
     path: '/thai-massage',
     outputPath: path.join(distDir, 'thai-massage', 'index.html'),
-    title: 'Thai Massage in Bhopal | Traditional Yoga Stretch & Mobility Spa',
-    description: 'Restore joint mobility with authentic Thai massage in Bhopal at Nandini Spa, MP Nagar. Traditional passive stretching, Sen line acupressure & relief from ₹2,899. Call now!',
-    h1: 'Traditional Thai Massage in Bhopal — Assisted Yoga Stretch & Mobility',
+    title: 'Thai Massage in Pune | Traditional Yoga Stretch & Mobility Spa',
+    description: 'Authentic Thai massage in Pune at Nandini Spa, Hadapsar. Traditional Nuad Thai, assisted yoga stretching & Sen meridian pressure from ₹2,899. Call concierge!',
+    h1: 'Traditional Thai Massage in Pune — Assisted Yoga Stretch & Mobility',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Ancient Nuad Thai bodywork combining assisted yoga passive stretching and rhythmic Sen line acupressure on comfortable floor mats in MP Nagar, Bhopal.',
+    summary: 'Ancient Nuad Thai bodywork combining assisted yoga passive stretching and rhythmic Sen line acupressure on comfortable floor mats in Hadapsar, Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Thai Massage Bhopal', path: '/thai-massage' },
+      { name: 'Thai Massage Pune', path: '/thai-massage' },
     ],
     faqs: [
       {
-        q: 'What is Traditional Thai Massage at Nandini Spa Bhopal?',
+        q: 'What is Traditional Thai Massage at Nandini Spa Pune?',
         a: 'Traditional Thai Massage is an ancient bodywork system integrating guided passive yoga stretches, joint mobilization, and rhythmic acupressure along biological Sen channels. It is practiced fully clothed on a comfortable floor mat with sterile loose cotton clothing provided.',
       },
       {
-        q: 'What are the benefits of Thai massage for desk workers and athletes in Bhopal?',
+        q: 'What are the benefits of Thai massage for desk workers and athletes in Pune?',
         a: 'Thai massage decompresses the spine, lengthens tight hamstrings, opens restricted hip flexors from prolonged sitting, and stimulates lymphatic circulation without applying heavy body oils.',
       },
       {
-        q: 'Where in Bhopal is Nandini Spa located for Thai massage?',
-        a: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh.',
+        q: 'Where in Pune is Nandini Spa located for Thai massage?',
+        a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
       },
     ],
     structuredData: [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Traditional Thai Massage in Bhopal',
-        description: 'Restore joint mobility with authentic Thai massage in Bhopal at Nandini Spa, MP Nagar. Traditional passive stretching, Sen line acupressure & relief from ₹2,899.',
+        name: 'Traditional Thai Massage in Pune',
+        description: 'Restore joint mobility with authentic Thai massage in Pune at Nandini Spa, Hadapsar. Traditional passive stretching, Sen line acupressure & relief from ₹2,899.',
         url: `${BASE_URL}/thai-massage`,
         provider: {
           '@type': 'DaySpa',
@@ -515,7 +516,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -529,7 +530,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Thai Massage Bhopal', item: `${BASE_URL}/thai-massage` },
+          { '@type': 'ListItem', position: 3, name: 'Thai Massage Pune', item: `${BASE_URL}/thai-massage` },
         ],
       },
       {
@@ -538,7 +539,7 @@ const routes = [
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'What is Traditional Thai Massage at Nandini Spa Bhopal?',
+            name: 'What is Traditional Thai Massage at Nandini Spa Pune?',
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Traditional Thai Massage is an ancient bodywork system integrating guided passive yoga stretches, joint mobilization, and rhythmic acupressure along biological Sen channels. It is practiced fully clothed on a comfortable floor mat with sterile loose cotton clothing provided.',
@@ -546,10 +547,10 @@ const routes = [
           },
           {
             '@type': 'Question',
-            name: 'Where in Bhopal is Nandini Spa located for Thai massage?',
+            name: 'Where in Pune is Nandini Spa located for Thai massage?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh.',
+              text: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
             },
           },
         ],
@@ -559,20 +560,20 @@ const routes = [
   {
     path: '/swedish-massage',
     outputPath: path.join(distDir, 'swedish-massage', 'index.html'),
-    title: 'Swedish Massage in Bhopal | Stress & Neck Relief | Nandini Spa',
-    description: 'Classic Swedish massage in Bhopal at Nandini Spa MP Nagar. Long rhythmic effleurage, neck & shoulder decompression & desk fatigue relief from ₹2,499. Book today!',
-    h1: 'Classic Swedish Massage in Bhopal — Stress Recovery & Muscular Decompression',
+    title: 'Swedish Massage in Pune | Stress & Neck Relief | Nandini Spa',
+    description: 'Classic Swedish massage in Pune at Nandini Spa Hadapsar. Long rhythmic effleurage, neck & shoulder decompression & desk fatigue relief from ₹2,499. Book today!',
+    h1: 'Classic Swedish Massage in Pune — Stress Recovery & Muscular Decompression',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Classical European bodywork utilizing long gliding effleurage and petrissage kneading to release trapezius stiffness, desk worker tension, and improve venous blood return in MP Nagar, Bhopal.',
+    summary: 'Classical European bodywork utilizing long gliding effleurage and petrissage kneading to release trapezius stiffness, desk worker tension, and improve venous blood return in Hadapsar, Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Swedish Massage Bhopal', path: '/swedish-massage' },
+      { name: 'Swedish Massage Pune', path: '/swedish-massage' },
     ],
     faqs: [
       {
-        q: 'What is Swedish massage, and what does the therapy entail at Nandini Spa Bhopal?',
+        q: 'What is Swedish massage, and what does the therapy entail at Nandini Spa Pune?',
         a: 'Swedish massage is the classical European gold standard for full-body relaxation using long, flowing gliding strokes (effleurage), muscle kneading (petrissage), and gentle friction to improve venous circulation and melt stress.',
       },
       {
@@ -584,8 +585,8 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Swedish Massage in Bhopal',
-        description: 'Classic Swedish massage in Bhopal at Nandini Spa MP Nagar. Long rhythmic effleurage, neck & shoulder decompression from ₹2,499.',
+        name: 'Swedish Massage in Pune',
+        description: 'Classic Swedish massage in Pune at Nandini Spa Hadapsar. Long rhythmic effleurage, neck & shoulder decompression from ₹2,499.',
         url: `${BASE_URL}/swedish-massage`,
         provider: {
           '@type': 'DaySpa',
@@ -594,7 +595,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -608,7 +609,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Swedish Massage Bhopal', item: `${BASE_URL}/swedish-massage` },
+          { '@type': 'ListItem', position: 3, name: 'Swedish Massage Pune', item: `${BASE_URL}/swedish-massage` },
         ],
       },
     ],
@@ -616,24 +617,24 @@ const routes = [
   {
     path: '/aromatherapy-massage',
     outputPath: path.join(distDir, 'aromatherapy-massage', 'index.html'),
-    title: 'Aromatherapy Massage in Bhopal | Organic Essential Oil Spa',
-    description: 'Restore calm with aromatherapy massage in Bhopal at Nandini Spa MP Nagar. Pure lavender, eucalyptus & chamomile essential oils for stress & sleep from ₹2,399.',
-    h1: 'Therapeutic Aromatherapy Massage in Bhopal — Organic Botanical Healing',
+    title: 'Aromatherapy Massage in Pune | Organic Essential Oil Spa',
+    description: 'Restore calm with aromatherapy massage in Pune at Nandini Spa Hadapsar. Pure lavender, eucalyptus & chamomile essential oils for stress & sleep from ₹2,399.',
+    h1: 'Therapeutic Aromatherapy Massage in Pune — Organic Botanical Healing',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Gentle rhythmic bodywork combined with single-origin botanical essential oils to soothe the central nervous system, induce restorative sleep, and hydrate climate-exposed skin in MP Nagar, Bhopal.',
+    summary: 'Gentle rhythmic bodywork combined with single-origin botanical essential oils to soothe the central nervous system, induce restorative sleep, and hydrate climate-exposed skin in Hadapsar, Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
-      { name: 'Aromatherapy Massage Bhopal', path: '/aromatherapy-massage' },
+      { name: 'Aromatherapy Massage Pune', path: '/aromatherapy-massage' },
     ],
     faqs: [
       {
-        q: 'What is aromatherapy massage at Nandini Spa Bhopal?',
+        q: 'What is aromatherapy massage at Nandini Spa Pune?',
         a: 'Aromatherapy massage combines gentle, rhythmic Swedish effleurage strokes with pure, therapeutic-grade botanical essential oils to calm the nervous system and promote restorative cellular relaxation.',
       },
       {
-        q: 'Which essential oils are used during the session in MP Nagar?',
+        q: 'Which essential oils are used during the session in Hadapsar?',
         a: 'We use 100% single-origin French lavender, Australian eucalyptus, Himalayan vetiver, and Roman chamomile in cold-pressed sweet almond or jojoba carrier oils.',
       },
     ],
@@ -641,8 +642,8 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': 'Service',
-        name: 'Aromatherapy Massage in Bhopal',
-        description: 'Restore calm with aromatherapy massage in Bhopal at Nandini Spa MP Nagar. Pure lavender, eucalyptus & chamomile essential oils from ₹2,399.',
+        name: 'Aromatherapy Massage in Pune',
+        description: 'Restore calm with aromatherapy massage in Pune at Nandini Spa Hadapsar. Pure lavender, eucalyptus & chamomile essential oils from ₹2,399.',
         url: `${BASE_URL}/aromatherapy-massage`,
         provider: {
           '@type': 'DaySpa',
@@ -651,7 +652,7 @@ const routes = [
         },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: 'Bhopal',
+          name: 'Pune',
         },
         offers: {
           '@type': 'Offer',
@@ -665,7 +666,7 @@ const routes = [
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${BASE_URL}/services` },
-          { '@type': 'ListItem', position: 3, name: 'Aromatherapy Massage Bhopal', item: `${BASE_URL}/aromatherapy-massage` },
+          { '@type': 'ListItem', position: 3, name: 'Aromatherapy Massage Pune', item: `${BASE_URL}/aromatherapy-massage` },
         ],
       },
     ],
@@ -673,12 +674,12 @@ const routes = [
   {
     path: '/booking',
     outputPath: path.join(distDir, 'booking', 'index.html'),
-    title: 'Book Spa Appointment in Bhopal | Nandini Spa Online Reservation',
-    description: 'Reserve your spa and massage appointment online at Nandini Spa Bhopal. Choose your preferred therapy, date, and time slot. Fast concierge confirmation via call or WhatsApp.',
-    h1: 'Reserve Your Spa Sanctuary Appointment in Bhopal',
+    title: 'Book Spa Appointment in Pune | Nandini Spa Online Reservation',
+    description: 'Reserve your spa and massage appointment online at Nandini Spa Pune. Choose your preferred therapy, date, and time slot. Fast concierge confirmation via call or WhatsApp.',
+    h1: 'Reserve Your Spa Sanctuary Appointment in Pune',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'index, follow',
-    summary: 'Online reservation intake for restorative bodywork, couples suites, and Ayurvedic rituals at Nandini Spa Bhopal.',
+    summary: 'Online reservation intake for restorative bodywork, couples suites, and Ayurvedic rituals at Nandini Spa Pune.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Book Appointment', path: '/booking' },
@@ -687,9 +688,9 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Book Spa Appointment in Bhopal | Nandini Spa Online Reservation',
+        name: 'Book Spa Appointment in Pune | Nandini Spa Online Reservation',
         url: `${BASE_URL}/booking`,
-        description: 'Online reservation intake for restorative bodywork, couples suites, and Ayurvedic rituals at Nandini Spa Bhopal.',
+        description: 'Online reservation intake for restorative bodywork, couples suites, and Ayurvedic rituals at Nandini Spa Pune.',
       },
       {
         '@context': 'https://schema.org',
@@ -704,9 +705,9 @@ const routes = [
   {
     path: '/gallery',
     outputPath: path.join(distDir, 'gallery', 'index.html'),
-    title: 'Sanctuary Photo Gallery | Nandini Spa Bhopal Treatment Suites',
-    description: 'Tour Nandini Spa Bhopal through our photo gallery. Explore private luxury suites, ensuite rainfall showers, basalt stone rituals & botanical spa amenities.',
-    h1: 'Visual Tour of Nandini Spa Sanctuary in Bhopal',
+    title: 'Sanctuary Photo Gallery | Nandini Spa Pune Treatment Suites',
+    description: 'Tour Nandini Spa Pune through our photo gallery. Explore private luxury suites, ensuite rainfall showers, basalt stone rituals & botanical spa amenities.',
+    h1: 'Visual Tour of Nandini Spa Sanctuary in Pune',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
     summary: 'Photographic tour of Nandini Spa treatment rooms, private hydro suites, volcanic basalt stones, and organic botanicals.',
@@ -728,12 +729,12 @@ const routes = [
   {
     path: '/contact',
     outputPath: path.join(distDir, 'contact', 'index.html'),
-    title: 'Contact Nandini Spa Bhopal | Location, Directions & Phone',
-    description: 'Contact Nandini Spa in MP Nagar, Bhopal. Open daily 9 AM – 10 PM. Call +91 90604 33848, chat on WhatsApp, or get Google Maps directions near Rani Kamlapati Station!',
-    h1: 'Contact Nandini Spa — Official Bhopal Location & Concierge',
+    title: 'Contact Nandini Spa Pune | Location, Directions & Phone',
+    description: 'Contact Nandini Spa at Rohan Plaza, Hadapsar, Pune. Open daily 9 AM – 10 PM. Call +91 90604 33848, email sannybhai0088@gmail.com, or get Google Maps directions!',
+    h1: 'Contact Nandini Spa — Official Pune Location & Concierge',
     ogImage: '/nandini-spa-location-updated.png',
     robots: 'index, follow',
-    summary: 'Official contact and location directory for Nandini Spa in Bhopal, Madhya Pradesh.',
+    summary: 'Official contact and location directory for Nandini Spa at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Contact & Location', path: '/contact' },
@@ -742,7 +743,7 @@ const routes = [
       {
         '@context': 'https://schema.org',
         '@type': 'ContactPage',
-        name: 'Contact Nandini Spa Bhopal',
+        name: 'Contact Nandini Spa Pune',
         url: `${BASE_URL}/contact`,
         mainEntity: {
           '@type': 'DaySpa',
@@ -754,7 +755,7 @@ const routes = [
             streetAddress: NAP_DETAILS.streetAddress,
             addressLocality: NAP_DETAILS.addressLocality,
             addressRegion: NAP_DETAILS.addressRegion,
-            ...(NAP_DETAILS.postalCode ? { postalCode: NAP_DETAILS.postalCode } : {}),
+            postalCode: NAP_DETAILS.postalCode,
             addressCountry: NAP_DETAILS.country,
           },
         },
@@ -772,8 +773,8 @@ const routes = [
   {
     path: '/privacy-policy',
     outputPath: path.join(distDir, 'privacy-policy', 'index.html'),
-    title: 'Privacy Policy | Nandini Spa Bhopal',
-    description: 'Read the privacy policy for Nandini Spa Bhopal. Learn how we handle guest inquiries, appointment details, website cookies, and personal data securely.',
+    title: 'Privacy Policy | Nandini Spa Pune',
+    description: 'Read the privacy policy for Nandini Spa Pune. Learn how we handle guest inquiries, appointment details, website cookies, and personal data securely.',
     h1: 'Privacy Policy & Guest Data Protection',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'index, follow',
@@ -782,8 +783,8 @@ const routes = [
   {
     path: '/terms',
     outputPath: path.join(distDir, 'terms', 'index.html'),
-    title: 'Terms & Sanctuary Etiquette | Nandini Spa Bhopal',
-    description: 'Review the terms of service, appointment cancellation policies, health contraindications, and sanctuary etiquette for Nandini Spa in Bhopal.',
+    title: 'Terms & Sanctuary Etiquette | Nandini Spa Pune',
+    description: 'Review the terms of service, appointment cancellation policies, health contraindications, and sanctuary etiquette for Nandini Spa in Pune.',
     h1: 'Terms of Service & Sanctuary Guidelines',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'index, follow',
@@ -792,8 +793,8 @@ const routes = [
   {
     path: '/404',
     outputPath: path.join(distDir, '404.html'),
-    title: 'Page Not Found (404) | Nandini Spa Bhopal',
-    description: 'The page you requested could not be found. Explore our therapeutic spa treatments, full body massage options, or contact our concierge in Bhopal.',
+    title: 'Page Not Found (404) | Nandini Spa Pune',
+    description: 'The page you requested could not be found. Explore our therapeutic spa treatments, full body massage options, or contact our concierge in Pune.',
     h1: '404 — Sanctuary Pathway Not Found',
     ogImage: '/nandini-logo-horizontal.png',
     robots: 'noindex, follow',
@@ -857,7 +858,7 @@ for (const route of routes) {
 
   const faqHtml = route.faqs && route.faqs.length
     ? `<section style="margin-top:30px;">
-        <h3>Frequently Asked Questions in Bhopal</h3>
+        <h3>Frequently Asked Questions in Pune</h3>
         ${route.faqs.map(f => `<div style="margin-bottom:16px;"><p><strong>Q: ${f.q}</strong></p><p>A: ${f.a}</p></div>`).join('')}
        </section>`
     : '';
@@ -867,12 +868,12 @@ for (const route of routes) {
       <!-- Prerendered Semantic HTML Content for Search Engine Crawlers & Fast Initial Paint -->
       <header style="background:#201C17; color:#FAF7F2; padding:24px 20px; text-align:center;">
         <h1>${route.h1}</h1>
-        <p>Nandini Spa — ${NAP_DETAILS.streetAddress}, ${NAP_DETAILS.addressLocality}, ${NAP_DETAILS.addressRegion}${NAP_DETAILS.postalCode ? ' ' + NAP_DETAILS.postalCode : ''} · Phone: <a href="tel:${NAP_DETAILS.phoneTel}" style="color:#ECE4D8;">${NAP_DETAILS.phone}</a> · ${NAP_DETAILS.hours}</p>
+        <p>Nandini Spa — ${NAP_DETAILS.streetAddress}, ${NAP_DETAILS.addressLocality}, ${NAP_DETAILS.addressRegion} ${NAP_DETAILS.postalCode} · Phone: <a href="tel:${NAP_DETAILS.phoneTel}" style="color:#ECE4D8;">${NAP_DETAILS.phone}</a> · ${NAP_DETAILS.hours}</p>
         <nav style="margin-top:14px; font-size:13px;">
           <a href="/" style="color:#7A9988; margin:0 8px;">Home</a>
           <a href="/about" style="color:#7A9988; margin:0 8px;">About Us</a>
           <a href="/services" style="color:#7A9988; margin:0 8px;">Services</a>
-          <a href="/massage-centre-mp-nagar" style="color:#7A9988; margin:0 8px;">MP Nagar Centre</a>
+          <a href="/massage-centre-mp-nagar" style="color:#7A9988; margin:0 8px;">Hadapsar Centre</a>
           <a href="/full-body-massage" style="color:#7A9988; margin:0 8px;">Full Body Massage</a>
           <a href="/couple-spa" style="color:#7A9988; margin:0 8px;">Couple Spa</a>
           <a href="/swedish-massage" style="color:#7A9988; margin:0 8px;">Swedish Massage</a>
@@ -890,7 +891,7 @@ for (const route of routes) {
         <p>${route.summary}</p>
         <div style="background:#F3EFE6; padding:20px; border-radius:8px; margin:24px 0;">
           <h3 style="margin-top:0;">Sanctuary Location & Contact Information</h3>
-          <p><strong>Address:</strong> ${NAP_DETAILS.streetAddress}, ${NAP_DETAILS.addressLocality}, ${NAP_DETAILS.addressRegion}${NAP_DETAILS.postalCode ? ' ' + NAP_DETAILS.postalCode : ''}</p>
+          <p><strong>Address:</strong> ${NAP_DETAILS.streetAddress}, ${NAP_DETAILS.addressLocality}, ${NAP_DETAILS.addressRegion} ${NAP_DETAILS.postalCode}</p>
           <p><strong>Phone / Reservations:</strong> <a href="tel:${NAP_DETAILS.phoneTel}">${NAP_DETAILS.phone}</a></p>
           <p><strong>Email:</strong> <a href="mailto:${NAP_DETAILS.email}">${NAP_DETAILS.email}</a></p>
           <p><strong>Operating Hours:</strong> ${NAP_DETAILS.hours}</p>

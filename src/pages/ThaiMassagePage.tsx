@@ -19,7 +19,7 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
 
   const faqs = [
     {
-      q: 'What is Traditional Thai Massage (Nuad Thai) at Nandini Spa Bhopal?',
+      q: 'What is Traditional Thai Massage (Nuad Thai) at Nandini Spa Pune?',
       a: 'Traditional Thai Massage is an ancient therapeutic discipline that integrates assisted yoga stretches, rhythmic palm and thumb acupressure along Sen energy channels, and joint mobilization. Unlike Western oil massages, it is performed on a comfortable floor mat with the guest wearing loose, comfortable cotton clothing provided by our sanctuary.',
     },
     {
@@ -31,12 +31,12 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
       a: 'Not at all. While Thai massage is invigorating and deeply stretching, our certified therapists carefully evaluate your individual flexibility beforehand and tailor every stretch to your personal comfort threshold. The rhythm is meditative, gentle, and deeply restorative.',
     },
     {
-      q: 'Who benefits most from Thai massage in Bhopal?',
+      q: 'Who benefits most from Thai massage in Pune?',
       a: 'Thai massage is exceptionally beneficial for athletes, yoga practitioners, corporate professionals with hip flexor and lower back stiffness from prolonged sitting, travelers suffering from flight fatigue, and anyone desiring profound flexibility without heavy oil application.',
     },
     {
-      q: 'Where in Bhopal is Nandini Spa located for Thai massage sessions?',
-      a: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh, offering easy accessibility and dedicated sanctuary suites.',
+      q: 'Where in Pune is Nandini Spa located for Thai massage sessions?',
+      a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     },
     {
       q: 'How can I book an authentic Thai massage appointment at Nandini Spa?',
@@ -47,13 +47,13 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Thai Massage Bhopal', path: '/thai-massage' },
+    { name: 'Thai Massage Pune', path: '/thai-massage' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Traditional Thai Massage in Bhopal',
+      'Traditional Thai Massage in Pune',
       seo.description,
       '/thai-massage',
       '2899'
@@ -125,20 +125,20 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
             <span>/</span>
             <Link to="/services" className="hover:text-white transition-colors">Services</Link>
             <span>/</span>
-            <span className="text-[#7A9988] font-medium">Thai Massage Bhopal</span>
+            <span className="text-[#7A9988] font-medium">Thai Massage Pune</span>
           </nav>
           
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-2">
-            Ancient Nuad Thai Bodywork · MP Nagar, Bhopal
+            Ancient Nuad Thai Bodywork · Hadapsar, Pune
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-[#FAF7F2] leading-tight text-balance">
-            Traditional Thai Massage in Bhopal — Assisted Yoga Stretch & Mobility
+            Traditional Thai Massage in Pune — Assisted Yoga Stretch & Mobility
           </h1>
 
           <p className="mt-4 text-sm sm:text-base text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
             Experience the ancient art of passive yoga stretching and rhythmic acupressure. 
-            Conducted on comfortable firm floor mats with loose clothing provided in our quiet sanctuary suites in Bhopal.
+            Conducted on comfortable firm floor mats with loose clothing provided in our quiet sanctuary suites in Pune.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
@@ -163,7 +163,7 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about Traditional Thai Massage appointments in Bhopal.")}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about Traditional Thai Massage appointments in Hadapsar, Pune.")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('thai_massage_hero')}
@@ -277,7 +277,7 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
               Frequently Asked Questions
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-medium mt-1">
-              Thai Massage in Bhopal: Answers for First-Time Guests
+              Thai Massage in Pune: Answers for First-Time Guests
             </h3>
           </div>
 
@@ -298,7 +298,7 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
         {/* Related Treatments Navigation */}
         <div className="p-6 bg-white rounded-xl border border-[#E3DACD] flex flex-col sm:flex-row items-center justify-between gap-4 mb-16">
           <div>
-            <h4 className="font-serif text-lg text-[#28231D] font-medium">Explore Other Specialized Bodywork in Bhopal</h4>
+            <h4 className="font-serif text-lg text-[#28231D] font-medium">Explore Other Specialized Bodywork in Pune</h4>
             <p className="text-xs text-[#685F53] mt-0.5">Looking for oil-based deep tissue or couple packages?</p>
           </div>
           <div className="flex flex-wrap items-center gap-3">
@@ -335,7 +335,7 @@ export const ThaiMassagePage: React.FC<ThaiMassagePageProps> = ({ onOpenBooking 
               Sanctuary Location
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-medium mt-1">
-              Visit Nandini Spa in Bhopal
+              Visit Nandini Spa in Pune
             </h3>
             <p className="text-xs text-[#685F53] mt-2">
               {BUSINESS_CONFIG.streetAddressPlaceholder}. Open daily 9:00 AM – 10:00 PM.

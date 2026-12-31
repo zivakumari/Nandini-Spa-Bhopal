@@ -19,7 +19,7 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
 
   const faqs = [
     {
-      q: 'What is aromatherapy massage, and how does it work at Nandini Spa Bhopal?',
+      q: 'What is aromatherapy massage, and how does it work at Nandini Spa Pune?',
       a: 'Aromatherapy massage combines gentle, rhythmic Swedish effleurage strokes with pure, therapeutic-grade botanical essential oils. As the warm organic oils are absorbed through your skin and their natural aromas inhaled, they stimulate the brain’s limbic system to reduce cortisol, calm racing thoughts, and promote restorative cellular relaxation.',
     },
     {
@@ -35,11 +35,11 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
       a: 'While deep tissue massage focuses on firm manual pressure and trigger-point breakdown for chronic muscular tightness, aromatherapy utilizes lighter, fluid gliding strokes designed specifically for sensory unwinding, nervous system restoration, and lymphatic circulation.',
     },
     {
-      q: 'Where in Bhopal can I experience aromatherapy massage at Nandini Spa?',
-      a: 'Nandini Spa is located in Maharana Pratap Nagar (MP Nagar), Bhopal, easily accessible near Habibganj (Rani Kamlapati) Railway Station and DB City Mall. We provide private climate-controlled suites with en-suite rainfall showers.',
+      q: 'Where in Pune can I experience aromatherapy massage at Nandini Spa?',
+      a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028. We provide private climate-controlled suites with en-suite rainfall showers.',
     },
     {
-      q: 'How can I book an aromatherapy massage session in Bhopal?',
+      q: 'How can I book an aromatherapy massage session in Pune?',
       a: 'You can reserve online through our booking portal, call our concierge at +91 90604 33848, or message us on WhatsApp for instant booking confirmation.',
     },
   ];
@@ -47,13 +47,13 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Aromatherapy Massage Bhopal', path: '/aromatherapy-massage' },
+    { name: 'Aromatherapy Massage Pune', path: '/aromatherapy-massage' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Aromatherapy Massage in Bhopal',
+      'Aromatherapy Massage in Pune',
       seo.description,
       '/aromatherapy-massage',
       '2399'
@@ -126,16 +126,16 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <Droplets className="w-3.5 h-3.5 text-[#7A9988]" />
-            <span>Maharana Pratap Nagar (MP Nagar), Bhopal</span>
+            <span>Sade Satra Nali, Hadapsar, Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            Therapeutic Aromatherapy Massage in Bhopal
+            Therapeutic Aromatherapy Massage in Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
             Surrender sensory overload to the healing power of unadulterated botanical oils. Experience gentle rhythmic European effleurage, 
-            custom essential oil formulations, and private suite tranquility at <strong>Nandini Spa Bhopal</strong> in MP Nagar.
+            custom essential oil formulations, and private suite tranquility at <strong>Nandini Spa Pune</strong> in Hadapsar.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -163,7 +163,7 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to inquire about aromatherapy massage appointments in MP Nagar.')}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to inquire about aromatherapy massage appointments in Hadapsar.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('aromatherapy_hero')}
@@ -197,7 +197,7 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
           </div>
           <div className="p-3">
             <Clock className="w-6 h-6 text-[#446353] mx-auto mb-1.5" />
-            <div className="text-xs font-semibold text-[#28231D]">Open Daily in MP Nagar</div>
+            <div className="text-xs font-semibold text-[#28231D]">Open Daily in Hadapsar</div>
             <div className="text-[11px] text-[#685F53]">9:00 AM – 10:00 PM appointment slots</div>
           </div>
         </div>
@@ -207,7 +207,7 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-            Artisan Formulations · Bhopal
+            Artisan Formulations · Pune
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
             Handcrafted Aromatherapeutic Blends
@@ -257,7 +257,7 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
               Holistic Benefits
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-              Why Choose Aromatherapy Massage in Bhopal?
+              Why Choose Aromatherapy Massage in Pune?
             </h2>
             <p className="mt-3 text-sm text-[#685F53] leading-relaxed">
               Beyond surface muscle relaxation, botanical aromatherapeutics trigger profound neuro-chemical shifts that lower blood pressure and restore mental serenity.
@@ -285,28 +285,28 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="bg-white rounded-xl p-8 border border-[#E3DACD] shadow-xs">
           <h2 className="font-serif text-2xl font-normal text-[#28231D] mb-4">
-            Complementary Therapies at Nandini Spa Bhopal
+            Complementary Therapies at Nandini Spa Pune
           </h2>
           <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed mb-6">
             Looking to combine your aromatherapy session with deeper muscular alignment or a romantic couple’s retreat? 
-            Explore our related restorative offerings in MP Nagar:
+            Explore our related restorative offerings in Hadapsar:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link to="/full-body-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Deep Bodywork</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Full Body Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Full Body Massage Pune →</span>
             </Link>
             <Link to="/swedish-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Gentle Stress Relief</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Swedish Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Swedish Massage Pune →</span>
             </Link>
             <Link to="/couple-spa" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">VIP Dual Suite</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Couple Spa in Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Couple Spa in Pune →</span>
             </Link>
             <Link to="/massage-centre-mp-nagar" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">Local MP Nagar Centre</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre MP Nagar →</span>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Local Hadapsar Centre</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre Hadapsar →</span>
             </Link>
           </div>
         </div>
@@ -345,14 +345,13 @@ export const AromatherapyMassagePage: React.FC<AromatherapyMassagePageProps> = (
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
               <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-1">
-                Sanctuary Location · MP Nagar Bhopal
+                Sanctuary Location · Hadapsar, Pune
               </div>
               <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-normal tracking-tight">
-                Visit Nandini Spa in MP Nagar, Bhopal
+                Visit Nandini Spa in Hadapsar, Pune
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                Conveniently situated in Maharana Pratap Nagar, Bhopal, within walking distance of prime commercial landmarks 
-                and rapid transit from Habibganj (Rani Kamlapati) Station.
+                Conveniently situated at {BUSINESS_CONFIG.streetAddressPlaceholder}.
               </p>
             </div>
             <div className="flex items-center gap-3 shrink-0">

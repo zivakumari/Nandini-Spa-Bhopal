@@ -17,16 +17,16 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
 
   const faqs = [
     {
-      q: 'What distinguishes Nandini Spa as Bhopal’s premier luxury spa?',
-      a: 'Nandini Spa redefines luxury wellness in Bhopal through uncompromising privacy and clinical standards. Every guest enjoys an individual climate-controlled suite with en-suite rainfall showers, autoclaved single-use linens, certified master therapists with deep musculoskeletal kinesiology training, 100% cold-pressed organic oils with no synthetic additives, and tailored post-therapy herbal infusions.',
+      q: 'What distinguishes Nandini Spa as Pune’s premier luxury spa?',
+      a: 'Nandini Spa redefines luxury wellness in Pune through uncompromising privacy and clinical standards. Every guest enjoys an individual climate-controlled suite with en-suite rainfall showers, autoclaved single-use linens, certified master therapists with deep musculoskeletal kinesiology training, 100% cold-pressed organic oils with no synthetic additives, and tailored post-therapy herbal infusions.',
     },
     {
       q: 'Are the treatment suites completely private and sound-damped?',
-      a: 'Yes. Our suites are acoustically engineered to isolate outside city noise from MP Nagar, providing total tranquility. Each room features dedicated en-suite shower and changing facilities, eliminating the need to walk through public corridors in robes.',
+      a: 'Yes. Our suites are acoustically engineered to isolate outside city noise from Hadapsar, providing total tranquility. Each room features dedicated en-suite shower and changing facilities, eliminating the need to walk through public corridors in robes.',
     },
     {
       q: 'Can corporate leaders, executives, and hotel guests book private VIP packages?',
-      a: 'Certainly. We cater extensively to business executives, travelers staying at Bhopal’s leading hotels (Courtyard by Marriott, Taj Lakefront, Jehan Numa), and local professionals requiring restorative deep-tissue decompression, quiet relaxation, and flexible appointments.',
+      a: 'Certainly. We cater extensively to business executives, travelers visiting Pune, and local professionals requiring restorative deep-tissue decompression, quiet relaxation, and flexible appointments.',
     },
     {
       q: 'What hygiene and sterilization protocols are enforced at Nandini Spa?',
@@ -37,13 +37,13 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Luxury Spa Bhopal', path: '/luxury-spa' },
+    { name: 'Luxury Spa Pune', path: '/luxury-spa' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Luxury Spa in Bhopal',
+      'Luxury Spa in Pune',
       seo.description,
       '/luxury-spa',
       '3499'
@@ -92,17 +92,17 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <Award className="w-3.5 h-3.5 text-[#C89D66]" />
-            <span>5-Star Sanctuary Experience · Bhopal</span>
+            <span>5-Star Sanctuary Experience · Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            5-Star Luxury Spa & Wellness Sanctuary in Bhopal
+            5-Star Luxury Spa & Wellness Sanctuary in Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
             Elevate self-care into an art form. Nandini Spa unites the precision of anatomical deep-tissue therapies 
             with the soothing opulence of private en-suite rainfall showers, organic botanicals, and meditative calm 
-            in the heart of Maharana Pratap Nagar, Bhopal.
+            in Hadapsar, Pune.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -130,7 +130,7 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to inquire about luxury spa reservations.')}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to inquire about luxury spa reservations.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('luxury_spa_hero')}
@@ -192,7 +192,7 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
               Authentic Shirodhara & Golden Abhyanga
             </h2>
             <p className="text-sm text-[#685F53] leading-relaxed">
-              Our most celebrated luxury therapy in Bhopal. Following a synchronized full-body Abhyanga 
+              Our most celebrated luxury therapy in Pune. Following a synchronized full-body Abhyanga 
               with warm Ayurvedic medicated oils, you experience Shirodhara: a continuous, rhythmic pendulum flow 
               of warm herbal oil poured gently across the brow (third-eye chakra) for 35 minutes to dissolve mental fatigue 
               and restore deep nervous system harmony.
@@ -224,7 +224,7 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
             <div className="rounded-xl overflow-hidden shadow-lg border border-[#E3DACD] aspect-4/3 bg-white">
               <img
                 src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80"
-                alt="Authentic Shirodhara and Ayurvedic Massage at Nandini Spa Bhopal"
+                alt="Authentic Shirodhara and Ayurvedic Massage at Nandini Spa Pune"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width="800"
@@ -242,7 +242,7 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
             Luxury Standard FAQs
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-            Frequently Asked Questions About Luxury Spa in Bhopal
+            Frequently Asked Questions About Luxury Spa in Pune
           </h2>
         </div>
 
@@ -265,10 +265,10 @@ export const LuxurySpaPage: React.FC<LuxurySpaPageProps> = ({ onOpenBooking }) =
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mx-auto text-center mb-8">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D]">
-              Convenient Central Location in Bhopal
+              Convenient Central Location in Pune
             </h2>
             <p className="text-xs sm:text-sm text-[#685F53] mt-2">
-              {BUSINESS_CONFIG.streetAddressPlaceholder}. Convenient access across Bhopal.
+              {BUSINESS_CONFIG.streetAddressPlaceholder}. Convenient access across Pune.
             </p>
           </div>
           <GoogleMapsEmbed />

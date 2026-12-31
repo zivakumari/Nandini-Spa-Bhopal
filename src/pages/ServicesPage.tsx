@@ -45,7 +45,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
       a: 'We provide single-use organic modesty undergarments, plush waffle robes, and sanitized slippers. During your session, you are fully draped with freshly warmed towels, uncovering only the specific muscle area being treated.',
     },
     {
-      q: 'How early should I arrive in Bhopal?',
+      q: 'How early should I arrive in Pune?',
       a: 'Please arrive 15 minutes prior to your scheduled reservation. This gives you time to unwind in our hydro-reflection lounge with a welcoming tisane and complete your wellness diagnostic sheet.',
     },
     {
@@ -81,10 +81,10 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
             <span className="text-[#7A9988] font-medium">Services & Pricing</span>
           </nav>
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-2">
-            The Nandini Menu · Bhopal
+            The Nandini Menu · Pune
           </div>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal tracking-tight text-[#FAF7F2]">
-            Restorative Therapies & Rituals in Bhopal
+            Restorative Therapies & Rituals in Pune
           </h1>
           <p className="mt-3 text-sm sm:text-base text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
             Explore our curated menu of musculoskeletal bodywork, hydrothermal stone care, and organic cellular facials. 
@@ -236,7 +236,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
               Specialized Therapies & Private Suites
             </span>
             <h3 className="font-serif text-xl sm:text-2xl text-[#28231D] font-medium mt-1">
-              Explore Our Signature Spa Categories in MP Nagar, Bhopal
+              Explore Our Signature Spa Categories in Hadapsar, Pune
             </h3>
             <p className="text-xs text-[#685F53] mt-1">
               Dedicated private suites, certified kinesiologists, and tailored treatment programs.
@@ -340,10 +340,10 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
             >
               <div>
                 <h4 className="font-serif text-base font-semibold text-[#28231D] group-hover:text-[#446353] transition-colors">
-                  MP Nagar Massage Centre
+                  Hadapsar Massage Centre
                 </h4>
                 <p className="text-xs text-[#685F53] mt-1 leading-relaxed">
-                  Centrally located in MP Nagar, near Habibganj (Rani Kamlapati) Station. Open daily 9 AM – 10 PM.
+                  Located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune. Open daily 9 AM – 10 PM.
                 </p>
               </div>
               <div className="mt-3 flex items-center gap-1 text-xs text-[#446353] font-medium">
@@ -390,7 +390,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
               Seeking a Bespoke Treatment Package?
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[#C5BBAF] max-w-xl mx-auto">
-              Our reservation team in Bhopal will gladly recommend the ideal combination of therapies 
+              Our reservation team in Pune will gladly recommend the ideal combination of therapies 
               tailored to your physical health and recovery schedule.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-4">

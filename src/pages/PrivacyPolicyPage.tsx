@@ -33,7 +33,7 @@ export const PrivacyPolicyPage: React.FC = () => {
             Privacy Policy & Data Protection
           </h1>
           <p className="mt-2 text-xs sm:text-sm text-[#C5BBAF]">
-            Last updated: October 2026 · Nandini Spa, Bhopal, Madhya Pradesh
+            Last updated: December 2026 · Nandini Spa, Hadapsar, Pune, Maharashtra
           </p>
         </div>
       </section>
@@ -112,7 +112,9 @@ export const PrivacyPolicyPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 text-[#685F53]">
                 <Mail className="w-4 h-4 text-[#446353]" />
-                <span>{BUSINESS_CONFIG.email}</span>
+                <a href={`mailto:${BUSINESS_CONFIG.email}`} className="hover:text-[#446353] hover:underline">
+                  {BUSINESS_CONFIG.email}
+                </a>
               </div>
               {BUSINESS_CONFIG.phone && (
                 <div className="flex items-center gap-2 text-[#685F53]">

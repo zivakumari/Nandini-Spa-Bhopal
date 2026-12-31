@@ -27,7 +27,7 @@ export const NotFoundPage: React.FC = () => {
 
         <p className="mt-4 text-sm sm:text-base text-[#685F53] leading-relaxed">
           The page or ritual you are seeking may have been relocated or is no longer available. 
-          Allow us to guide you back to our restorative treatments in Bhopal.
+          Allow us to guide you back to our restorative treatments in Pune.
         </p>
 
         {/* Helpful Pathway Links */}

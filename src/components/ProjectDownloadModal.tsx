@@ -16,7 +16,7 @@ export const ProjectDownloadModal: React.FC<ProjectDownloadModalProps> = ({ isOp
     { name: 'src/config/business.ts', desc: 'Central office location, Google Maps embed & contact configuration' },
     { name: 'src/data/spaData.ts', desc: 'Nandini Spa therapies catalog, prices (₹), durations, gallery & reviews' },
     { name: 'src/components/Header.tsx', desc: 'Top bar navigation with Nandini eucalyptus sage branding & logo' },
-    { name: 'src/components/Footer.tsx', desc: 'Warm espresso footer with Bhopal local context, hours & brand details' },
+    { name: 'src/components/Footer.tsx', desc: 'Warm espresso footer with Pune local context, hours & brand details' },
     { name: 'src/components/Logo.tsx', desc: 'Scalable vector branding emblem and typography component' },
     { name: 'src/components/GoogleMapsEmbed.tsx', desc: 'Official Google Maps embed linked to centralized config' },
     { name: 'src/components/BookingModal.tsx', desc: 'Concierge appointment reservation form with validation' },

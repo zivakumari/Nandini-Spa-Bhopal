@@ -58,14 +58,14 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onOpenBooking }) => {
             <span className="text-[#7A9988] font-medium">Sanctuary Gallery</span>
           </nav>
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-2">
-            Sanctuary Visual Tour · Bhopal
+            Sanctuary Visual Tour · Pune
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl font-normal tracking-tight text-[#FAF7F2]">
-            Visual Tour of Nandini Spa Sanctuary in Bhopal
+            Visual Tour of Nandini Spa Sanctuary in Pune
           </h1>
           <p className="mt-3 text-sm sm:text-base text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
             Experience the soothing warm cream, eucalyptus sage, and natural stone aesthetics of our suites, 
-            hydro-reflection spaces, and authentic therapy rooms in MP Nagar, Bhopal.
+            hydro-reflection spaces, and authentic therapy rooms in Hadapsar, Pune.
           </p>
         </div>
       </section>

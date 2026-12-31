@@ -36,14 +36,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
             <span className="text-[#7A9988] font-medium">About Us</span>
           </nav>
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-3">
-            Our Purpose & Ethos · Bhopal
+            Our Purpose & Ethos · Pune
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2]">
             About {BUSINESS_CONFIG.brandName}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
             Founded on the conviction that authentic wellness requires more than temporary relaxation—it requires 
-            thoughtful anatomical care, unadulterated botanicals, and total sensory calm in MP Nagar, Bhopal.
+            thoughtful anatomical care, unadulterated botanicals, and total sensory calm in Hadapsar, Pune.
           </p>
         </div>
       </section>
@@ -61,7 +61,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
             </h2>
             <p className="text-sm sm:text-base text-[#685F53] leading-relaxed">
               Urban living subjects our bodies to unrelenting postural strain, elevated cortisol, 
-              and cognitive fatigue. <strong>{BUSINESS_CONFIG.brandName}</strong> was created in Bhopal 
+              and cognitive fatigue. <strong>{BUSINESS_CONFIG.brandName}</strong> was created in Pune 
               to provide an intentional counterweight—a sanctuary designed around water, warmth, and deliberate touch.
             </p>
             <p className="text-sm sm:text-base text-[#685F53] leading-relaxed">
@@ -75,7 +75,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
             <div className="rounded-xl overflow-hidden shadow-xl aspect-4/3 bg-[#F3EFE6] border border-[#E3DACD]">
               <img
                 src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80"
-                alt="Therapeutic wellness sanctuary suites at Nandini Spa Bhopal"
+                alt="Therapeutic wellness sanctuary suites at Nandini Spa Pune"
                 referrerPolicy="no-referrer"
                 loading="lazy"
                 width="800"
@@ -110,7 +110,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                   Our Sanctuary Mission
                 </h3>
                 <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                  To provide Bhopal with an uncompromising standard of holistic therapy, combining 
+                  To provide Pune with an uncompromising standard of holistic therapy, combining 
                   precision physical kinesiology with timeless restorative rituals.
                 </p>
               </div>
@@ -210,13 +210,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
                 <span>Visit Our Sanctuary</span>
               </div>
               <h3 className="font-serif text-2xl text-[#28231D] font-normal">
-                {BUSINESS_CONFIG.brandName} Bhopal
+                {BUSINESS_CONFIG.brandName} Pune
               </h3>
               <p className="text-sm text-[#685F53] leading-relaxed">
                 {BUSINESS_CONFIG.streetAddressPlaceholder}
               </p>
               <p className="text-xs text-[#8C8275]">
-                Centrally located near Habibganj (Rani Kamlapati Railway Station), DB City Mall, and Zone 1 & 2 commercial complexes. Open daily 9:00 AM – 10:00 PM.
+                Centrally located above Aarambh Banquet Hall on DP Road, Sade Satra Nali, Hadapsar, near Umang Hospital and Amanora Park. Open daily 9:00 AM – 10:00 PM.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">

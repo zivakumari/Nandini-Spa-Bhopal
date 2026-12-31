@@ -93,24 +93,24 @@ export interface BusinessConfig {
  */
 export const businessLocation = {
   name: "Nandini Spa",
-  address: "22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011, India",
-  city: "Bhopal",
-  state: "Madhya Pradesh",
+  address: "Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028",
+  city: "Pune",
+  state: "Maharashtra",
   country: "India",
-  postalCode: "462011",
-  latitude: 23.231228599999998,
-  longitude: 77.43317379999999,
+  postalCode: "411028",
+  latitude: 18.5089,
+  longitude: 73.9260,
   placeUrl:
-    "https://www.google.com/maps/search/?api=1&query=22%2C%20Ram%20Gopal%20Maheshwari%20Marg%2C%20Near%20City%20Bank%2C%20Indira%20Press%20Complex%2C%20Zone-I%2C%20Maharana%20Pratap%20Nagar%2C%20Bhopal%2C%20Madhya%20Pradesh%20462011%2C%20India",
+    "https://www.google.com/maps/search/?api=1&query=Rohan%20Plaza%2C%20C%20301%2C%20DP%20Rd%2C%20above%20Aarambh%20Banquet%20Hall%2C%20Sade%20Satra%20Nali%2C%20Hadapsar%2C%20Pune%2C%20Maharashtra%20411028",
   directionsUrl:
-    "https://www.google.com/maps/dir/?api=1&destination=22%2C+Ram+Gopal+Maheshwari+Marg%2C+Near+City+Bank%2C+Indira+Press+Complex%2C+Zone-I%2C+Maharana+Pratap+Nagar%2C+Bhopal%2C+Madhya+Pradesh+462011%2C+India",
+    "https://www.google.com/maps/dir/?api=1&destination=Rohan+Plaza%2C+C+301%2C+DP+Rd%2C+above+Aarambh+Banquet+Hall%2C+Sade+Satra+Nali%2C+Hadapsar%2C+Pune%2C+Maharashtra+411028",
 };
 
 export const BUSINESS_CONFIG: BusinessConfig = {
   brandName: "Nandini Spa",
   brandShort: "Nandini Spa",
   tagline: "Sanctuary of Restorative Spa & Holistic Bodywork",
-  shortDescription: "An exquisite restorative wellness and spa sanctuary in Bhopal, Madhya Pradesh. Uniting therapeutic deep-tissue bodywork, warm basalt stone care, authentic Ayurvedic rituals, and calming botanical aromatherapy in quiet, climate-controlled suites.",
+  shortDescription: "An exquisite restorative wellness and spa sanctuary in Hadapsar, Pune, Maharashtra. Uniting therapeutic deep-tissue bodywork, warm basalt stone care, authentic Ayurvedic rituals, and calming botanical aromatherapy in quiet, climate-controlled suites.",
   siteUrl: typeof import.meta !== "undefined" && import.meta.env?.VITE_SITE_URL ? import.meta.env.VITE_SITE_URL : "https://www.nandinispa.online",
   zipFileName: "nandini-spa-project.zip",
   
@@ -127,13 +127,13 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   city: businessLocation.city,
   state: businessLocation.state,
   country: businessLocation.country,
-  locality: "Indira Press Complex, Zone-I, Maharana Pratap Nagar",
-  zipCode: "462011",
-  streetAddressPlaceholder: "22, Ram Gopal Maheshwari Marg, Near City Bank, Indira Press Complex, Zone-I, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011, India",
+  locality: "Sade Satra Nali, Hadapsar",
+  zipCode: "411028",
+  streetAddressPlaceholder: "Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028",
   isExactStreetAddressConfigured: true,
 
   // Contact Information
-  email: "anilbhai00555@gmail.com",
+  email: "sannybhai0088@gmail.com",
   
   // Mobile / Phone configuration
   phone: "+91 90604 33848",
@@ -145,12 +145,12 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   isWhatsappConfigured: true,
 
 
-  // Google Maps Integration — Official verified listing for Nandini Spa, Bhopal
+  // Google Maps Integration — Official location for Nandini Spa, Hadapsar, Pune
   maps: {
     latitude: businessLocation.latitude,
     longitude: businessLocation.longitude,
     zoomLevel: 16,
-    embedUrl: "https://maps.google.com/maps?q=22%2C%20Ram%20Gopal%20Maheshwari%20Marg%2C%20Near%20City%20Bank%2C%20Indira%20Press%20Complex%2C%20Zone-I%2C%20Maharana%20Pratap%20Nagar%2C%20Bhopal%2C%20Madhya%20Pradesh%20462011%2C%20India&t=&z=16&ie=UTF8&iwloc=B&output=embed",
+    embedUrl: "https://maps.google.com/maps?q=Rohan%20Plaza%2C%20C%20301%2C%20DP%20Rd%2C%20above%20Aarambh%20Banquet%20Hall%2C%20Sade%20Satra%20Nali%2C%20Hadapsar%2C%20Pune%2C%20Maharashtra%20411028&t=&z=16&ie=UTF8&iwloc=B&output=embed",
     placeUrl: businessLocation.placeUrl,
     directionsUrl: businessLocation.directionsUrl,
     apiKey: typeof import.meta !== "undefined" ? import.meta.env?.VITE_GOOGLE_MAPS_API_KEY : undefined,
@@ -175,7 +175,7 @@ export const BUSINESS_CONFIG: BusinessConfig = {
  */
 export function getGoogleMapsEmbedUrl(query?: string, zoom = 16): string {
   // If no custom query is provided or query matches Nandini Spa, return the verified exact embed URL
-  if (!query || query.includes("Nandini") || query.includes("Indira Press") || query.includes("Ram Gopal") || query.includes("Maharana Pratap Nagar")) {
+  if (!query || query.includes("Nandini") || query.includes("Rohan Plaza") || query.includes("Sade Satra Nali") || query.includes("Hadapsar")) {
     return BUSINESS_CONFIG.maps.embedUrl;
   }
 
@@ -195,7 +195,7 @@ export function getGoogleMapsEmbedUrl(query?: string, zoom = 16): string {
  * Helper utility to build navigation directions URL pointing to destination
  */
 export function getGoogleMapsDirectionsUrl(destinationQuery?: string): string {
-  if (!destinationQuery || destinationQuery.includes("Nandini") || destinationQuery.includes("Indira Press") || destinationQuery.includes("Ram Gopal") || destinationQuery.includes("Bhopal")) {
+  if (!destinationQuery || destinationQuery.includes("Nandini") || destinationQuery.includes("Rohan Plaza") || destinationQuery.includes("Sade Satra Nali") || destinationQuery.includes("Hadapsar") || destinationQuery.includes("Pune")) {
     return businessLocation.directionsUrl;
   }
   const encoded = encodeURIComponent(destinationQuery);

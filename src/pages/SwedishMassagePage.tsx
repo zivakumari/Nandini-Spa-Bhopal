@@ -19,7 +19,7 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
 
   const faqs = [
     {
-      q: 'What is Swedish massage, and what does the therapy entail at Nandini Spa Bhopal?',
+      q: 'What is Swedish massage, and what does the therapy entail at Nandini Spa Pune?',
       a: 'Swedish massage is the classical European gold standard for full-body relaxation. It utilizes five fundamental therapeutic techniques: effleurage (long, flowing gliding strokes), petrissage (kneading and lifting muscle bundles), friction (deep circular pressure to break down adhesions), tapotement (rhythmic cupping/percussion), and gentle vibration. At Nandini Spa, this is performed with warmed sweet almond oil in private climate-controlled suites.',
     },
     {
@@ -28,15 +28,15 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
     },
     {
       q: 'Is Swedish massage effective for neck, shoulder, and desk fatigue?',
-      a: 'Exceptionally so. Our Swedish protocol pays dedicated attention to the upper trapezius, levator scapulae, and cervical spine—the primary muscle groups congested by computer work, mobile device posture, and long commutes in Bhopal.',
+      a: 'Exceptionally so. Our Swedish protocol pays dedicated attention to the upper trapezius, levator scapulae, and cervical spine—the primary muscle groups congested by computer work, mobile device posture, and long commutes in Pune.',
     },
     {
       q: 'What should I wear, and is guest privacy guaranteed?',
       a: 'Your modesty is safeguarded at all times. We provide sterile single-use disposable modesty undergarments, plush waffle robes, and sanitized slippers. You remain fully draped beneath freshly autoclaved warm towels throughout the therapy, with only the limb or back area currently being treated uncovered.',
     },
     {
-      q: 'Where is Nandini Spa located for Swedish massage appointments in Bhopal?',
-      a: 'Nandini Spa is located in Maharana Pratap Nagar (MP Nagar), Bhopal, convenient to Habibganj (Rani Kamlapati) Railway Station, DB City Mall, and Arera Colony.',
+      q: 'Where is Nandini Spa located for Swedish massage appointments in Pune?',
+      a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     },
     {
       q: 'How do I book a Swedish massage slot?',
@@ -47,13 +47,13 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Swedish Massage Bhopal', path: '/swedish-massage' },
+    { name: 'Swedish Massage Pune', path: '/swedish-massage' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Swedish Massage in Bhopal',
+      'Swedish Massage in Pune',
       seo.description,
       '/swedish-massage',
       '2499'
@@ -98,16 +98,16 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <Activity className="w-3.5 h-3.5 text-[#7A9988]" />
-            <span>Maharana Pratap Nagar (MP Nagar), Bhopal</span>
+            <span>Sade Satra Nali, Hadapsar, Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            Classic Swedish Massage in Bhopal
+            Classic Swedish Massage in Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
             Erase postural desk fatigue, neck tightness, and accumulated mental strain with authentic European bodywork. 
-            Enjoy rhythmic effleurage gliding, warm sweet almond oil, and private ensuite shower suites at <strong>Nandini Spa Bhopal</strong>.
+            Enjoy rhythmic effleurage gliding, warm sweet almond oil, and private ensuite shower suites at <strong>Nandini Spa Pune</strong>.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -135,7 +135,7 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to book a Swedish Massage session in MP Nagar.')}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to book a Swedish Massage session in Hadapsar.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('swedish_hero')}
@@ -179,7 +179,7 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-            The Five Classical Movements · Bhopal
+            The Five Classical Movements · Pune
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
             How Swedish Bodywork Renews Your Musculature
@@ -210,13 +210,13 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="max-w-2xl">
             <span className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] block mb-2">
-              Corporate & Executive Wellness in MP Nagar
+              Corporate & Executive Wellness in Hadapsar
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-normal text-[#FAF7F2]">
               Suffering from Tech Neck or Prolonged Desk Strain?
             </h2>
             <p className="mt-3 text-sm text-[#ECE4D8] font-light leading-relaxed">
-              Extended hours in front of laptops in Bhopal’s corporate offices compress the spine and shorten shoulder fascia. 
+              Extended hours in front of laptops in Pune’s corporate offices compress the spine and shorten shoulder fascia. 
               Our Swedish stress recovery protocol is specifically tuned to release trapped lactic acid and restore upright posture.
             </p>
           </div>
@@ -235,7 +235,7 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="bg-white rounded-xl p-8 border border-[#E3DACD] shadow-xs">
           <h2 className="font-serif text-2xl font-normal text-[#28231D] mb-4">
-            Explore Other Treatments at Nandini Spa Bhopal
+            Explore Other Treatments at Nandini Spa Pune
           </h2>
           <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed mb-6">
             Compare our massage modalities to find the ideal therapy for your wellness journey:
@@ -243,7 +243,7 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link to="/full-body-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Deeper Tension</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Full Body Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Full Body Massage Pune →</span>
             </Link>
             <Link to="/aromatherapy-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Essential Oils</span>
@@ -251,11 +251,11 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
             </Link>
             <Link to="/thai-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Yoga Stretches</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Thai Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Thai Massage Pune →</span>
             </Link>
             <Link to="/massage-centre-mp-nagar" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
-              <span className="text-xs font-semibold text-[#446353] block mb-1">MP Nagar Location</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre MP Nagar →</span>
+              <span className="text-xs font-semibold text-[#446353] block mb-1">Hadapsar Location</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre Hadapsar →</span>
             </Link>
           </div>
         </div>
@@ -294,14 +294,13 @@ export const SwedishMassagePage: React.FC<SwedishMassagePageProps> = ({ onOpenBo
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
               <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-1">
-                Centrally Located in Bhopal
+                Centrally Located in Pune
               </div>
               <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D] font-normal tracking-tight">
-                Visit Nandini Spa in MP Nagar, Bhopal
+                Visit Nandini Spa in Hadapsar, Pune
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                Nandini Spa is located in Maharana Pratap Nagar, Bhopal. Open daily 9:00 AM – 10:00 PM with parking access and 
-                proximity to major hotels and Habibganj (Rani Kamlapati) Station.
+                Nandini Spa is located at {BUSINESS_CONFIG.streetAddressPlaceholder}. Open daily 9:00 AM – 10:00 PM with parking access.
               </p>
             </div>
             <div className="flex items-center gap-3 shrink-0">

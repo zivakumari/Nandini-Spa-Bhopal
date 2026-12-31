@@ -216,7 +216,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 <Sparkles className="w-4 h-4 text-[#446353] shrink-0 mt-0.5" />
                 <div>
                   <span className="font-medium text-[#28231D]">Tailored Mindful Care:</span> Submit your preferred 
-                  treatment and timing. Our concierge desk in Bhopal will review therapist availability and promptly confirm your slot.
+                  treatment and timing. Our concierge desk in Pune will review therapist availability and promptly confirm your slot.
                 </div>
               </div>
 

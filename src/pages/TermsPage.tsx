@@ -33,7 +33,7 @@ export const TermsPage: React.FC = () => {
             Terms of Service & Sanctuary Etiquette
           </h1>
           <p className="mt-2 text-xs sm:text-sm text-[#C5BBAF]">
-            Operating standards · Nandini Spa, Bhopal, Madhya Pradesh
+            Operating standards · Nandini Spa, Hadapsar, Pune, Maharashtra
           </p>
         </div>
       </section>

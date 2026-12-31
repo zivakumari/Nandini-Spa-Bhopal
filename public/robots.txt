@@ -1,4 +1,4 @@
-# Production robots.txt for Nandini Spa Bhopal
+# Production robots.txt for Nandini Spa Pune
 # https://www.nandinispa.online/
 
 User-agent: *

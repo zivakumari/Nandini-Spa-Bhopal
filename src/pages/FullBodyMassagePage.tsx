@@ -19,7 +19,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
 
   const faqs = [
     {
-      q: 'What is included in a full body massage session at Nandini Spa Bhopal?',
+      q: 'What is included in a full body massage session at Nandini Spa Pune?',
       a: 'Every full body massage includes a preliminary muscular posture check, a warm floral foot soak, custom-blended organic carrier oils (sweet almond, jojoba, or black sesame), full anatomical manipulation from neck to toes in a private climate-controlled suite, en-suite hot rainfall shower amenities, and a soothing herbal tisane.',
     },
     {
@@ -31,11 +31,11 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
       a: 'Your modesty and comfort are our absolute priority. We provide sterile single-use disposable undergarments, plush waffle robes, and sanitized slippers. During therapy, you remain fully draped under freshly autoclaved warm towels, with only the specific muscle area being worked on uncovered.',
     },
     {
-      q: 'Where in Bhopal is Nandini Spa located for body massage appointments?',
-      a: 'Nandini Spa is conveniently located in Bhopal, Madhya Pradesh. We are easily accessible across the city.',
+      q: 'Where in Pune is Nandini Spa located for body massage appointments?',
+      a: 'Nandini Spa is located at Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028.',
     },
     {
-      q: 'How do I book a full body massage slot in Bhopal?',
+      q: 'How do I book a full body massage slot in Pune?',
       a: 'You can reserve online through our appointment booking system, call our concierge directly at +91 90604 33848, or message us on WhatsApp for same-day availability.',
     },
   ];
@@ -43,13 +43,13 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Full Body Massage Bhopal', path: '/full-body-massage' },
+    { name: 'Full Body Massage Pune', path: '/full-body-massage' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Full Body Massage in Bhopal',
+      'Full Body Massage in Pune',
       seo.description,
       '/full-body-massage',
       '2499'
@@ -111,17 +111,17 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <MapPin className="w-3.5 h-3.5" />
-            <span>Maharana Pratap Nagar (MP Nagar), Bhopal</span>
+            <span>Sade Satra Nali, Hadapsar, Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            Therapeutic Full Body Massage in Bhopal
+            Therapeutic Full Body Massage in Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
             Relieve physical exhaustion and deep-seated spinal compression with master anatomical bodywork. 
             Enjoy personalized trigger-point manipulation, heated basalt stones, and cold-pressed botanical essences 
-            in private, sound-damped treatment suites at <strong>Nandini Spa Bhopal</strong>.
+            in private, sound-damped treatment suites at <strong>Nandini Spa Pune</strong>.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -149,7 +149,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to inquire about full body massage appointments.')}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to inquire about full body massage appointments.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('full_body_hero')}
@@ -193,7 +193,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-            Signature Bodywork Therapies · Bhopal
+            Signature Bodywork Therapies · Pune
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
             Our Full Body Massage Modalities
@@ -263,7 +263,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
               Clinically Informed Bodywork for Everyday Wellness
             </h2>
             <p className="text-sm text-[#685F53] leading-relaxed">
-              Sedentary desk work, long commutes across Bhopal, and high stress compress the lumbar spine 
+              Sedentary desk work, long commutes across Pune, and high stress compress the lumbar spine 
               and tighten the upper trapezius muscles. At Nandini Spa, our treatments do not simply glide over the skin; 
               they engage the fascial system, stretch tight tendons, and restore venous blood flow.
             </p>
@@ -293,7 +293,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
             <div className="rounded-xl overflow-hidden shadow-lg border border-[#E3DACD] aspect-4/3 bg-white">
               <img
                 src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80"
-                alt="Therapist performing deep tissue full body massage in Bhopal at Nandini Spa"
+                alt="Therapist performing deep tissue full body massage in Pune at Nandini Spa"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width="800"
@@ -308,15 +308,15 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-[#E3DACD]">
         <div className="bg-white rounded-xl p-8 border border-[#E3DACD] shadow-xs">
           <h2 className="font-serif text-2xl font-normal text-[#28231D] mb-3">
-            Explore Related Therapies at Nandini Spa Bhopal
+            Explore Related Therapies at Nandini Spa Pune
           </h2>
           <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed mb-6">
-            Looking for a specific massage technique or visiting our MP Nagar location? Explore these specialized pathways:
+            Looking for a specific massage technique or visiting our Hadapsar location? Explore these specialized pathways:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link to="/swedish-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Gentle Stress Relief</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Swedish Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Swedish Massage Pune →</span>
             </Link>
             <Link to="/aromatherapy-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Pure Essential Oils</span>
@@ -324,11 +324,11 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
             </Link>
             <Link to="/thai-massage" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Joint Mobility</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Thai Massage Bhopal →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Thai Massage Pune →</span>
             </Link>
             <Link to="/massage-centre-mp-nagar" className="p-4 rounded-lg bg-[#FAF7F2] hover:bg-[#E7EFEA] border border-[#E3DACD] transition-colors group">
               <span className="text-xs font-semibold text-[#446353] block mb-1">Local Sanctuary Hub</span>
-              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre MP Nagar →</span>
+              <span className="text-sm font-medium text-[#28231D] group-hover:text-[#446353]">Massage Centre Hadapsar →</span>
             </Link>
           </div>
         </div>
@@ -341,7 +341,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
             Guest Inquiries
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-            Frequently Asked Questions About Body Massage in Bhopal
+            Frequently Asked Questions About Body Massage in Pune
           </h2>
         </div>
 
@@ -364,7 +364,7 @@ export const FullBodyMassagePage: React.FC<FullBodyMassagePageProps> = ({ onOpen
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mx-auto text-center mb-8">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D]">
-              Visit Our Sanctuary in MP Nagar, Bhopal
+              Visit Our Sanctuary in Hadapsar, Pune
             </h2>
             <p className="text-xs sm:text-sm text-[#685F53] mt-2">
               Located at {BUSINESS_CONFIG.streetAddressPlaceholder}. Easily accessible with dedicated visitor parking.

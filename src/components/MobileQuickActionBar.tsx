@@ -11,7 +11,7 @@ export const MobileQuickActionBar: React.FC<MobileQuickActionBarProps> = ({ onOp
   const phoneTel = BUSINESS_CONFIG.phone ? BUSINESS_CONFIG.phone.replace(/[^0-9+]/g, '') : '+919060433848';
   const whatsappNum = BUSINESS_CONFIG.whatsappNumber ? BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '') : '919060433848';
   const defaultWhatsAppText = encodeURIComponent(
-    `Hello Nandini Spa, I would like to inquire about spa treatments and appointments in MP Nagar, Bhopal.`
+    `Hello Nandini Spa, I would like to inquire about spa treatments and appointments in Hadapsar, Pune.`
   );
 
   return (

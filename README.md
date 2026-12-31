@@ -1,12 +1,12 @@
 # Nandini Spa
 
-An exquisite wellness and restorative spa sanctuary web application in Bhopal, Madhya Pradesh. Uniting therapeutic deep-tissue bodywork, calming hydro-thermal rituals, botanical skin therapies, and authentic Ayurvedic healing in quiet, climate-controlled suites.
+An exquisite wellness and restorative spa sanctuary web application in Hadapsar, Pune, Maharashtra. Uniting therapeutic deep-tissue bodywork, calming hydro-thermal rituals, botanical skin therapies, and authentic Ayurvedic healing in quiet, climate-controlled suites.
 
 ## Brand Identity & Meaning
 
 - **Name**: **Nandini Spa** (Tagline: *Sanctuary of Restorative Spa & Holistic Bodywork*).
   - *Etymology*: Derived from *Nandini* (meaning joyful, pleasing, delightful, and bringing serenity and contentment).
-  - *Context*: Tailored for restorative spa therapy, Ayurvedic herbal poultices, Balinese palm therapy, deep recovery, and mindful relaxation in Bhopal.
+  - *Context*: Tailored for restorative spa therapy, Ayurvedic herbal poultices, Balinese palm therapy, deep recovery, and mindful relaxation in Hadapsar, Pune.
 - **Custom Logo Emblem**: An original vector insignia uniting the sacred botanical lotus petal cradling a golden core seed and tranquil zen water arc, symbolizing restoration, purity, and life balance.
 - **Refined Color Palette**: Warm Ivory (`#FAF7F2`), Soft Cream (`#F3EFE6`), Muted Eucalyptus Green (`#446353`), Warm Ochre/Gold (`#C89D66`), Soft Terracotta (`#B3644C`), Warm Taupe & Sand (`#ECE4D8`), and Deep Espresso Noir (`#201C17`).
 

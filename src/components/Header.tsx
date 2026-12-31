@@ -20,7 +20,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking, onOpenConfig }) =
     { name: 'Services', path: '/services' },
     { name: 'Full Body Massage', path: '/full-body-massage' },
     { name: 'Couple Spa', path: '/couple-spa' },
-    { name: 'MP Nagar Centre', path: '/massage-centre-mp-nagar' },
+    { name: 'Hadapsar Centre', path: '/massage-centre-mp-nagar' },
     { name: 'Gallery', path: '/gallery' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -45,7 +45,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking, onOpenConfig }) =
           <div className="flex items-center gap-4 text-[#C5BBAF]">
             <span className="flex items-center gap-1.5 text-[#F5F0E8]">
               <MapPin className="w-3.5 h-3.5 text-[#7A9988] shrink-0" />
-              <span title={BUSINESS_CONFIG.streetAddressPlaceholder}>Zone-I, MP Nagar, {BUSINESS_CONFIG.city}</span>
+              <span title={BUSINESS_CONFIG.streetAddressPlaceholder}>{BUSINESS_CONFIG.locality}, {BUSINESS_CONFIG.city}</span>
             </span>
             <span className="hidden sm:inline text-[#8C8275]">·</span>
             <span className="hidden sm:inline text-[#ECE4D8]/90">Open Daily: 9:00 AM – 10:00 PM</span>

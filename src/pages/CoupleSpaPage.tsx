@@ -17,7 +17,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
 
   const faqs = [
     {
-      q: 'What is included in the Nandini Sanctuary Couples Haven package in Bhopal?',
+      q: 'What is included in the Nandini Sanctuary Couples Haven package in Pune?',
       a: 'The Couples Haven includes complete private VIP suite seclusion for 90 minutes, side-by-side bespoke 75-minute therapeutic massages (Deep Tissue, Swedish, or Aromatherapy customized for each guest), warm rose and mint mineral foot soak rituals, subtle scalp tension release, private ensuite rainfall shower amenities, and artisan herbal tisanes with celebratory fruit delicacies.',
     },
     {
@@ -30,20 +30,20 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
     },
     {
       q: 'Can we book a couple spa session as an anniversary or birthday surprise gift?',
-      a: 'Yes! We offer bespoke gift reservations and digital gift vouchers. Our concierge team can arrange custom welcome messages, floral touches, and discreet billing arrangements for surprise celebrations in Bhopal.',
+      a: 'Yes! We offer bespoke gift reservations and digital gift vouchers. Our concierge team can arrange custom welcome messages, floral touches, and discreet billing arrangements for surprise celebrations in Pune.',
     },
   ];
 
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
-    { name: 'Couple Spa Bhopal', path: '/couple-spa' },
+    { name: 'Couple Spa Pune', path: '/couple-spa' },
   ];
 
   const structuredData = [
     generateServiceSchema(
       baseUrl,
-      'Couple Spa in Bhopal',
+      'Couple Spa in Pune',
       seo.description,
       '/couple-spa',
       '5899'
@@ -69,17 +69,17 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
 
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2E2822] text-[#7A9988] text-xs font-semibold uppercase tracking-widest mb-4 border border-[#3E362E]">
             <Heart className="w-3.5 h-3.5 text-[#B3644C]" />
-            <span>VIP Dual Sanctuary Suite · Bhopal</span>
+            <span>VIP Dual Sanctuary Suite · Pune</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight text-[#FAF7F2] leading-tight">
-            Luxury Couple Spa Sanctuary in Bhopal
+            Luxury Couple Spa Sanctuary in Pune
           </h1>
 
           <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-[#ECE4D8] font-light max-w-3xl mx-auto leading-relaxed">
             Escape into complete tranquility together. Experience side-by-side synchronized massages 
             in our private VIP executive suite, complete with private rainfall showers, aromatic rose foot soaks, 
-            and artisan herbal refreshments in Maharana Pratap Nagar, Bhopal.
+            and artisan herbal refreshments in Hadapsar, Pune.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -107,7 +107,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
 
             {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
               <a
-                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Bhopal, I would like to inquire about booking the Couple Spa package.')}`}
+                href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Nandini Spa Pune, I would like to inquire about booking the Couple Spa package.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick('couple_spa_hero')}
@@ -184,7 +184,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
             <div className="rounded-xl overflow-hidden shadow-lg border border-[#E3DACD] aspect-4/3 bg-[#F3EFE6]">
               <img
                 src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80"
-                alt="VIP Couples Spa Suite at Nandini Spa Bhopal"
+                alt="VIP Couples Spa Suite at Nandini Spa Pune"
                 className="w-full h-full object-cover"
                 loading="lazy"
                 width="800"
@@ -203,7 +203,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
               Unforgettable Memories
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-              Perfect For Special Occasions in Bhopal
+              Perfect For Special Occasions in Pune
             </h2>
           </div>
 
@@ -228,7 +228,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
               <Award className="w-8 h-8 text-[#C89D66] mb-4" />
               <h3 className="font-serif text-xl font-medium text-[#28231D] mb-2">Weekend Wellness Retreat</h3>
               <p className="text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                The perfect weekend retreat without leaving Bhopal. Recharge bodily energy and enjoy uninterrupted connection in our sanctuary suites.
+                The perfect weekend retreat without leaving Pune. Recharge bodily energy and enjoy uninterrupted connection in our sanctuary suites.
               </p>
             </div>
           </div>
@@ -242,7 +242,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
             Common Questions
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#28231D] font-normal tracking-tight">
-            Couple Spa FAQs · Bhopal
+            Couple Spa FAQs · Pune
           </h2>
         </div>
 
@@ -265,7 +265,7 @@ export const CoupleSpaPage: React.FC<CoupleSpaPageProps> = ({ onOpenBooking }) =
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mx-auto text-center mb-8">
             <h2 className="font-serif text-2xl sm:text-3xl text-[#28231D]">
-              Visit Nandini Spa in Bhopal
+              Visit Nandini Spa in Pune
             </h2>
             <p className="text-xs sm:text-sm text-[#685F53] mt-2">
               {BUSINESS_CONFIG.streetAddressPlaceholder}. Secure underground parking available.

@@ -21,7 +21,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onOpenConfig }) =
               Restore Balance to Body and Mind
             </h3>
             <p className="mt-2 text-[#C5BBAF] text-sm leading-relaxed">
-              Step away from the rush of Bhopal into quiet, climate-controlled treatment suites. 
+              Step away from the rush of Pune into quiet, climate-controlled treatment suites. 
               Surrender tension to anatomical muscle manipulation, warm basalt stones, and pure botanical essences.
             </p>
           </div>
@@ -52,7 +52,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onOpenConfig }) =
               <Logo variant="light" size="md" useFullBadge={false} />
             </Link>
             <p className="text-xs text-[#C5BBAF] leading-relaxed">
-              Bhopal’s premier restorative spa sanctuary. We combine kinetic bodywork, 
+              Pune’s premier restorative spa sanctuary. We combine kinetic bodywork, 
               mineral hydro-therapies, and ancient Ayurvedic rituals to awaken holistic equilibrium.
             </p>
 
@@ -84,25 +84,25 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onOpenConfig }) =
                 <Link to="/services" className="hover:text-[#FAF7F2] transition-colors">Treatments & Pricing</Link>
               </li>
               <li>
-                <Link to="/full-body-massage" className="hover:text-[#FAF7F2] transition-colors">Full Body Massage Bhopal</Link>
+                <Link to="/full-body-massage" className="hover:text-[#FAF7F2] transition-colors">Full Body Massage Pune</Link>
               </li>
               <li>
-                <Link to="/couple-spa" className="hover:text-[#FAF7F2] transition-colors">Couple Spa Bhopal</Link>
+                <Link to="/couple-spa" className="hover:text-[#FAF7F2] transition-colors">Couple Spa Pune</Link>
               </li>
               <li>
-                <Link to="/swedish-massage" className="hover:text-[#FAF7F2] transition-colors">Swedish Massage Bhopal</Link>
+                <Link to="/swedish-massage" className="hover:text-[#FAF7F2] transition-colors">Swedish Massage Pune</Link>
               </li>
               <li>
                 <Link to="/aromatherapy-massage" className="hover:text-[#FAF7F2] transition-colors">Aromatherapy Massage</Link>
               </li>
               <li>
-                <Link to="/thai-massage" className="hover:text-[#FAF7F2] transition-colors">Thai Massage Bhopal</Link>
+                <Link to="/thai-massage" className="hover:text-[#FAF7F2] transition-colors">Thai Massage Pune</Link>
               </li>
               <li>
                 <Link to="/luxury-spa" className="hover:text-[#FAF7F2] transition-colors">Luxury Spa Experience</Link>
               </li>
               <li>
-                <Link to="/massage-centre-mp-nagar" className="hover:text-[#FAF7F2] transition-colors">Massage Centre MP Nagar</Link>
+                <Link to="/massage-centre-mp-nagar" className="hover:text-[#FAF7F2] transition-colors">Massage Centre Hadapsar</Link>
               </li>
               <li>
                 <Link to="/booking" className="hover:text-[#FAF7F2] transition-colors">Book Online Appointment</Link>
@@ -208,13 +208,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onOpenConfig }) =
 
         </div>
 
-        {/* Bottom Bar & Bhopal Local Context */}
+        {/* Bottom Bar & Pune Local Context */}
         <div className="mt-14 pt-8 border-t border-[#332D26] flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#C5BBAF]/80">
           <div>
             © {new Date().getFullYear()} {BUSINESS_CONFIG.brandName}. All rights reserved. 
             <span className="hidden md:inline"> · </span>
             <span className="block md:inline text-[#C5BBAF]/60">
-              Luxury Spa & Restorative Sanctuary in Bhopal, Madhya Pradesh.
+              Luxury Spa & Restorative Sanctuary in Hadapsar, Pune, Maharashtra.
             </span>
           </div>
 

@@ -69,14 +69,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenConfig, onOpenBo
             <span className="text-[#7A9988] font-medium">Contact & Location</span>
           </nav>
           <div className="text-xs font-semibold uppercase tracking-widest text-[#7A9988] mb-2">
-            Sanctuary Inquiries & Location · Bhopal
+            Sanctuary Inquiries & Location · Pune
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl font-normal tracking-tight text-[#FAF7F2]">
             Contact {BUSINESS_CONFIG.brandName}
           </h1>
           <p className="mt-3 text-sm sm:text-base text-[#ECE4D8] font-light max-w-2xl mx-auto leading-relaxed">
             Have questions about specialized musculoskeletal treatments, group reservations, or navigation? 
-            Our concierge in Maharana Pratap Nagar, Bhopal is at your service.
+            Our concierge in Hadapsar, Pune is at your service.
           </p>
         </div>
       </section>
@@ -238,7 +238,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenConfig, onOpenBo
                   Inquiry Dispatched
                 </h4>
                 <p className="mt-2 text-xs sm:text-sm text-[#685F53] max-w-md">
-                  Thank you, <strong>{name}</strong>. Our concierge desk in Bhopal has received your note and will reply to 
+                  Thank you, <strong>{name}</strong>. Our concierge desk in Pune has received your note and will reply to 
                   <strong> {email}</strong> shortly.
                 </p>
                 <div className="mt-6 flex gap-3">
@@ -401,23 +401,23 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenConfig, onOpenBo
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div className="max-w-3xl">
               <div className="text-xs font-semibold uppercase tracking-widest text-[#446353] mb-2">
-                Bhopal Spa & Official Location
+                Pune Spa & Official Location
               </div>
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#28231D] font-normal tracking-tight">
-                Find Nandini Spa in Bhopal
+                Find Nandini Spa in Hadapsar, Pune
               </h2>
               <p className="mt-3 text-xs sm:text-sm text-[#685F53] leading-relaxed">
-                Centrally situated in Bhopal, Madhya Pradesh, Nandini Spa is Bhopal’s serene sanctuary for certified musculoskeletal bodywork and restorative holistic therapy. Whether you need a rejuvenating{' '}
+                Centrally situated in Hadapsar, Pune, Maharashtra, Nandini Spa is Pune’s serene sanctuary for certified musculoskeletal bodywork and restorative holistic therapy. Whether you need a rejuvenating{' '}
                 <Link to="/full-body-massage" className="text-[#446353] font-medium hover:underline">
-                  Full Body Massage in Bhopal
+                  Full Body Massage in Pune
                 </Link>
                 , an exclusive suite for a relaxing{' '}
                 <Link to="/couple-spa" className="text-[#446353] font-medium hover:underline">
-                  Couple Spa Bhopal
+                  Couple Spa Pune
                 </Link>
                 , or premium thermal amenities at our{' '}
                 <Link to="/luxury-spa" className="text-[#446353] font-medium hover:underline">
-                  Luxury Spa in Bhopal
+                  Luxury Spa in Pune
                 </Link>
                 , our master therapists are ready to serve you.
               </p>
@@ -452,7 +452,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenConfig, onOpenBo
 
               {BUSINESS_CONFIG.isWhatsappConfigured && BUSINESS_CONFIG.whatsappNumber && (
                 <a
-                  href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about spa appointments in MP Nagar, Bhopal.")}`}
+                  href={`https://wa.me/${BUSINESS_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hello Nandini Spa, I would like to inquire about spa appointments in Hadapsar, Pune.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackWhatsAppClick('contact_map_header')}
