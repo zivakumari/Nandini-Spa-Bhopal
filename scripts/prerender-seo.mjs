@@ -12,7 +12,7 @@ if (!fs.existsSync(templatePath)) {
 
 const templateHtml = fs.readFileSync(templatePath, 'utf8');
 
-const BASE_URL = (process.env.VITE_SITE_URL || 'https://nandinispa.store').replace(/\/+$/, '');
+const BASE_URL = (process.env.VITE_SITE_URL || 'https://www.nandinispa.store').replace(/\/+$/, '');
 
 const NAP_DETAILS = {
   name: 'Nandini Spa',
@@ -52,7 +52,7 @@ const routes = [
       },
       {
         q: 'How can I book an appointment at Nandini Spa Pune?',
-        a: 'You can book online at https://nandinispa.store/booking, call our concierge at +91 90604 33848, email sannybhai0088@gmail.com, or message us on WhatsApp.',
+        a: 'You can book online at https://www.nandinispa.store/booking, call our concierge at +91 90604 33848, email sannybhai0088@gmail.com, or message us on WhatsApp.',
       },
     ],
     structuredData: [

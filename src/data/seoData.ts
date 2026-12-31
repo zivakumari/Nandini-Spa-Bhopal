@@ -17,7 +17,7 @@ export interface RouteSEOConfig {
  * or alternate hosts (e.g. www.) would emit conflicting canonical URLs.
  */
 export const getProductionBaseUrl = (): string => {
-  return (BUSINESS_CONFIG.siteUrl || 'https://nandinispa.store').replace(/\/+$/, '');
+  return (BUSINESS_CONFIG.siteUrl || 'https://www.nandinispa.store').replace(/\/+$/, '');
 };
 
 /**

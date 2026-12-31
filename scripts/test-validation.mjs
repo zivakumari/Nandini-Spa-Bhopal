@@ -19,7 +19,7 @@ function assert(condition, message) {
   }
 }
 
-const CANONICAL_DOMAIN = 'https://nandinispa.store';
+const CANONICAL_DOMAIN = 'https://www.nandinispa.store';
 const OFFICIAL_EMAIL = 'sannybhai0088@gmail.com';
 const OFFICIAL_ADDRESS = 'Rohan Plaza, C 301, DP Rd, above Aarambh Banquet Hall, Sade Satra Nali, Hadapsar, Pune, Maharashtra 411028';
 const NEW_MAPS_EMBED_URL = 'https://maps.google.com/maps?q=Rohan%20Plaza%2C%20C%20301%2C%20DP%20Rd%2C%20above%20Aarambh%20Banquet%20Hall%2C%20Sade%20Satra%20Nali%2C%20Hadapsar%2C%20Pune%2C%20Maharashtra%20411028&t=&z=16&ie=UTF8&iwloc=B&output=embed';
@@ -47,7 +47,7 @@ if (fs.existsSync(sitemapPath)) {
   const locs = [...content.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   assert(locs.length === 15, `sitemap.xml has 15 canonical indexable URLs (got ${locs.length})`);
   assert(new Set(locs).size === locs.length, 'sitemap.xml contains zero duplicate URLs');
-  assert(locs.every((u) => u.startsWith(`${CANONICAL_DOMAIN}/`)), 'every sitemap <loc> uses canonical HTTPS nandinispa.store domain');
+  assert(locs.every((u) => u.startsWith(`${CANONICAL_DOMAIN}/`)), 'every sitemap <loc> uses canonical HTTPS www.nandinispa.store domain');
   const lastmods = [...content.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
   assert(lastmods.length === locs.length && lastmods.every((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)), 'every sitemap entry has a valid YYYY-MM-DD lastmod');
 }
@@ -78,7 +78,7 @@ if (fs.existsSync(vercelConfigPath)) {
   assert(vContent.includes('must-revalidate'), 'vercel.json enforces must-revalidate on robots.txt and sitemap.xml');
   assert(vContent.includes('X-Robots-Tag') && vContent.includes('noindex, follow'), 'vercel.json sets X-Robots-Tag noindex on /404');
   assert(!vContent.includes('nandinispa.online'), 'vercel.json contains zero old nandinispa.online redirects');
-  assert(!vContent.includes('www.nandinispa.store'), 'vercel.json avoids conflicting www redirect rules that could loop with Vercel Dashboard');
+  assert(!vContent.includes('"redirects"'), 'vercel.json delegates apex->www 308 redirect to Vercel Dashboard (prevents redirect loops)');
   try {
     JSON.parse(vContent);
     assert(true, 'vercel.json is valid JSON');

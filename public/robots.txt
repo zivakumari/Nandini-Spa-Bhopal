@@ -1,5 +1,5 @@
-# Production robots.txt for Nandini Spa Pune
-# https://nandinispa.store/
+# Production robots.txt for Nandini Spa
+# https://www.nandinispa.store/
 
 User-agent: *
 Allow: /
@@ -14,4 +14,4 @@ Disallow: /*.zip$
 # so search engines can crawl it and drop it cleanly rather than blocking it.
 
 # XML Sitemap
-Sitemap: https://nandinispa.store/sitemap.xml
+Sitemap: https://www.nandinispa.store/sitemap.xml
